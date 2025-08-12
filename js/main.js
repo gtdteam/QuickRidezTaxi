@@ -1377,5 +1377,31 @@
     }
 
 
+    // read more 3 dots
+    document.querySelectorAll(".testimonial-desc").forEach(p => {
+        let maxWords = parseInt(p.getAttribute("data-max-words")) || 10;
+        let words = p.textContent.trim().split(" ");
+
+        if (words.length > maxWords) {
+            let visibleText = words.slice(0, maxWords).join(" ");
+            let hiddenText = words.slice(maxWords).join(" ");
+
+            p.innerHTML = `
+      ${visibleText}<span class="dots" style="cursor:pointer;color:blue;">...</span>
+      <span class="more-text" style="display:none;"> ${hiddenText}</span>
+    `;
+
+            p.querySelector(".dots").addEventListener("click", function () {
+                this.style.display = "none";
+                p.querySelector(".more-text").style.display = "inline";
+            });
+        }
+    });
+
+
 
 })(jQuery);
+
+
+
+
