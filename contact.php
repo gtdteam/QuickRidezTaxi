@@ -69,7 +69,7 @@
                             <h5 class="contact-title mb-15">Email Us</h5>
                             <div class="contact-content">
                                 <a href=""><span class="__cf_email__">HariomTravel@gmail.com</span></a>
-                                <a href=""><span class="__cf_email__">HariomTravel@gmail.com</span></a>
+                                <a href=""><span class="__cf_email__">info@hariOM.com</span></a>
                             </div>
                         </div>
                     </div>
@@ -85,27 +85,22 @@
                 </div>
             </div>
         </section>
-        <!-- contact-address area end -->
 
-        <!-- contact form area start -->
         <section class="bd-contact-form section-space-bottom">
             <div class="container">
                 <div class="row gy-24 justify-content-between">
                     <div class="col-xxl-5 col-xl-5 col-lg-6">
                         <div class="section-title-wrapper">
                             <span class="section-subtitle mb-10">Contact us</span>
-                            <h3 class="section-title mb-15">Get 100% Free Course Contact With Us!</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit massa mi. Aliquam hendrerit urna
-                                pellentesque</p>
+                            <h3 class="section-title mb-15"> If you have any query, feel free to contact us!</h3>
+                            <p>Get in touch with us for affordable car rentals and travel packages across Delhi NCR and India.</p>
                             <div class="section-divider mb-25"></div>
                             <div class="contact-social">
                                 <span class="contact-social-title d-block mb-30">Follow Us here:</span>
                                 <div class="social-menu">
                                     <ul>
                                         <li><a class="facebook" href="https://facebook.com/" target="blank"><i class="icon-facebook"></i></a></li>
-                                        <li><a class="twitter" href="https://twitter.com/" target="blank"><i class="icon-twitter-x"></i></a></li>
                                         <li><a class="instagram" href="https://www.instagram.com" target="blank"><i class="icon-instagram"></i></a></li>
-                                        <li><a class="linkedin" href="https://www.linkedin.com" target="blank"><i class="icon-linkedin"></i></a></li>
                                         <li><a class="youtube" href="https://youtube.com/"><i class="icon-youtube"></i></a>
                                         </li>
                                     </ul>
@@ -131,35 +126,30 @@
                                         </div>
                                     </div>
                                     <div class="col-md-12">
+                                        <div class="floating-form-input">
+                                            <input type="number" class="inputText" id="phone" name="phone" required="">
+                                            <span class="floating-label">Your Phone No.</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-12">
                                         <div class="input-box-select">
                                             <select name="service" id="service">
-                                                <option value="wild tour">Wild Tour</option>
-                                                <option value="city tour">City Tour</option>
-                                                <option value="skydrive">Skydrive</option>
+                                                <option value="">Services</option>
+                                                <option value="Local Travel">Local Travel</option>
+                                                <option value="Outstation Travel">Outstation Travel</option>
+                                                <option value="Airport Pick & Drop">Airport Pick & Drop</option>
+                                                <option value="Railway Pick & Drop">Railway Pick & Drop</option>
+                                                <option value="Outstation Package">Outstation Package</option>
+                                                <option value="Corporate Outstation">Corporate Outstation</option>
+                                                <option value="Business Outstation">Business Outstation</option>
                                             </select>
                                         </div>
                                     </div>
                                     <div class="col-md-12">
-                                        <div class="form-input-box">
-                                            <div class="floating-form-input">
-                                                <textarea class="textareaText" id="message" name="message" required=""></textarea>
-                                                <span class="floating-label-two">Your Message</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-12">
-                                        <div class="contact-form-check mb-20">
-                                            <label class="footer-form-check-label has-black">
-                                                <input type="checkbox" id="agreeTerms" name="agreeTerms">
-                                                <svg viewBox="0 0 64 64" height="2em" width="2em">
-                                                    <path d="M 0 16 V 56 A 8 8 90 0 0 8 64 H 56 A 8 8 90 0 0 64 56 V 8 A 8 8 90 0 0 56 0 H 8 A 8 8 90 0 0 0 8 V 16 L 32 48 L 64 16 V 8 A 8 8 90 0 0 56 0 H 8 A 8 8 90 0 0 0 8 V 56 A 8 8 90 0 0 8 64 H 56 A 8 8 90 0 0 64 56 V 16" pathLength="575.0541381835938" class="path"></path>
-                                                </svg> I agree to all terms and policies
-                                            </label>
-                                        </div>
                                         <div class="contact-form-btn">
                                             <button type="submit" class="bd-primary-btn btn-style has-arrow is-bg radius-60">
                                                 <span class="bd-primary-btn-arrow arrow-right"><i class="fa-regular fa-arrow-right"></i></span>
-                                                <span class="bd-primary-btn-text">Sent Now</span>
+                                                <span class="bd-primary-btn-text">Send Now</span>
                                                 <span class="bd-primary-btn-circle"></span>
                                                 <span class="bd-primary-btn-arrow arrow-left"><i class="fa-regular fa-arrow-right"></i></span>
                                             </button>

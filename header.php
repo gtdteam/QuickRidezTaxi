@@ -11,9 +11,9 @@
                     <div class="offcanvas-close">
                         <button class="offcanvas-close-icon animation--flip">
                             <span class="offcanvas-m-lines">
-                                <span class="offcanvas-m-line line--1"></span><span
-                                    class="offcanvas-m-line line--2"></span><span
-                                    class="offcanvas-m-line line--3"></span>
+                                <span class="offcanvas-m-line line--1"></span>
+                                <span class="offcanvas-m-line line--2"></span>
+                                <span class="offcanvas-m-line line--3"></span>
                             </span>
                         </button>
                     </div>
@@ -23,8 +23,7 @@
                 <div class="offcanvas-about d-none d-lg-block mb-25">
                     <h5 class="offcanvas-title-meta">About Hari OM Tour & Travels</h5>
                     <p>Explore stunning destinations and create immersive travel experiences that inspire wanderlust
-                        and
-                        captivate your audience from the start.</p>
+                        and captivate your audience from the start.</p>
                 </div>
                 <div class="offcanvas-contact mb-25">
                     <h5 class="offcanvas-title-meta">Contact Info</h5>
@@ -43,7 +42,7 @@
                                 <a href="tel:+917428205294"><i class="far fa-phone"></i></a>
                             </div>
                             <div class="offcanvas-contact-text">
-                                <a href="tel:+917428205294">+91 7428205294</a>
+                                <a href="tel:+917428205294">+91 7428205294, <br> +91 9818985281</a>
                             </div>
                         </li>
                         <li class="d-flex align-items-center gap-10">
@@ -83,7 +82,7 @@
                     </div>
                     <div class="header-top-left-item">
                         <span><i class="fa-solid fa-envelope"></i></span>
-                        <a href="mailto:HariomTravel@gmail.com">+91 7428205294</a>
+                        <a href="mailto:HariomTravel@gmail.com">7428205294, 9818985281</a>
                     </div>
                 </div>
                 <div class="heder-top-right d-none d-md-flex align-items-center gap-3">
@@ -117,30 +116,30 @@
                                             <li><a href="index.php">Home</a></li>
                                             <li><a href="about.php">About Us</a></li>
                                             <li class="menu-item-has-children">
-                                                <a href="index.php">Our Services</a>
+                                                <a href="services.php">Our Services</a>
                                                 <ul class="submenu last-children">
                                                     <li class="menu-item-has-children">
-                                                        <a href="">Local Travel Car Service</a>
+                                                        <a href="local.php">Local Travel Car Service</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="">Outstation Travel Car Service</a>
+                                                        <a href="outstation.php">Outstation Travel Car Service</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="">Airport Pick & Drop</a>
+                                                        <a href="airport.php">Airport Pick & Drop</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="">Railway Pick & Drop</a>
+                                                        <a href="railway.php">Railway Pick & Drop</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="">Outstation Packages for Corporate</a>
+                                                        <a href="corporate.php">Outstation Packages for Corporate</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="">Outstation Packages for Business</a>
+                                                        <a href="business.php">Outstation Packages for Business</a>
                                                     </li>
                                                 </ul>
                                             </li>
                                             <li><a href="fleet.php">Our Fleets</a></li>
-                                            <li><a href="book.php">Book Now</a></li>
+                                            <li><a href="book.php">Yatra Registration</a></li>
                                             <li><a href="contact.php">Contact Us</a></li>
                                         </ul>
                                     </nav>
@@ -155,17 +154,10 @@
                                     </a>
                                 </div>
                             </div>
-                            <div class="header-hamburger ml-20 d-none">
-                                <button type="button" class="hamburger-btn offcanvas-open-btn">
-                                    <span>01</span>
-                                    <span>01</span>
-                                    <span>01</span>
-                                </button>
-                            </div>
                         </div>
                     </div>
-                    <div>
-                        <a href="" class="d-xs-none bd-primary-btn btn-style has-arrow is-bg btn-tertiary is-white">
+                    <div class="d-none d-md-block">
+                        <a href="https://api.whatsapp.com/send?phone=7428205294" target="_blank" class="bd-primary-btn btn-style has-arrow is-bg btn-tertiary is-white">
                             <span class="bd-primary-btn-arrow arrow-right"><i class="fa-regular fa-arrow-right"></i></span>
                             <span class="bd-primary-btn-text">Call Now</span>
                             <span class="bd-primary-btn-circle"></span>

@@ -2826,11 +2826,11 @@ textarea:focus {
 .bd-breadcrumb {
   position: relative;
   z-index: 2;
-  min-height: 550px;
+  min-height: 350px;
 }
 @media only screen and (min-width: 576px) and (max-width: 767px), (max-width: 575px) {
   .bd-breadcrumb {
-    min-height: 360px;
+    min-height: 260px;
   }
 }
 .bd-breadcrumb-bg {
@@ -10541,7 +10541,7 @@ input:checked + .switch:before {
 }
 
 .footer-2-col-2 {
-  padding-inline-start: 124px;
+  padding-inline-start: 50px;
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px), only screen and (min-width: 768px) and (max-width: 991px), only screen and (min-width: 576px) and (max-width: 767px), (max-width: 575px) {
   .footer-2-col-2 {
@@ -10550,7 +10550,7 @@ input:checked + .switch:before {
 }
 
 .footer-2-col-3 {
-  padding-inline-start: 89px;
+  /* padding-inline-start: 89px; */
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px), only screen and (min-width: 768px) and (max-width: 991px), only screen and (min-width: 576px) and (max-width: 767px), (max-width: 575px) {
   .footer-2-col-3 {

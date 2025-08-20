@@ -10,7 +10,7 @@
     <div class="section-space">
         <div class="container">
             <div class="row gy-24">
-                <div class="col-xl-3 col-lg-3 col-sm-6">
+                <div class="col-lg-4 col-sm-6">
                     <div class="footer-widget footer-2-col-1">
                         <div class="footer-widget-logo mb-40">
                             <a href="index.php">
@@ -18,8 +18,7 @@
                             </a>
                         </div>
                         <div class="footer-widget-content">
-                            <p>Welcome to HariOM Tour & Travels, dedicated to offering reliable and personalized travel solutions to unforgettable adventures and immersive travel
-                                experiences. Explore with us and let your journey begin!</p>
+                            <p>Welcome to HariOM Tour & Travels, dedicated to offering reliable and personalized travel solutions to unforgettable adventures and immersive travel                              experiences. Explore with us and let your journey begin!</p>
                             <div class="d-flex flex-wrap align-items-center gap--5">
                                 <span class="b6">Follow Us:</span>
                                 <div class="theme-social">
@@ -30,37 +29,37 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-3 col-lg-3 col-sm-6">
+                <div class="col-lg-2 col-sm-6">
                     <div class="footer-widget footer-2-col-2">
                         <h5 class="footer-widget-title">Quick Links</h5>
                         <div class="footer-widget-links">
                             <ul>
-                                <li class="underline"><a href="about.php">Home</a></li>
+                                <li class="underline"><a href="index.php">Home</a></li>
                                 <li class="underline"><a href="about.php">About Us</a></li>
-                                <li class="underline"><a href="contact.php">Our Services</a></li>
-                                <li class="underline"><a href="team.php">Our Fleets</a></li>
-                                <li class="underline"><a href="tour-details.php">Book Now</a></li>
+                                <li class="underline"><a href="services.php">Our Services</a></li>
+                                <li class="underline"><a href="fleet.php">Our Fleets</a></li>
+                                <li class="underline"><a href="book.php">Yatra Registration</a></li>
                                 <li class="underline"><a href="contact.php">Contact Us</a></li>
                             </ul>
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-3 col-lg-2 col-sm-6">
+                <div class="col-lg-3 col-sm-6">
                     <div class="footer-widget footer-2-col-3">
                         <h5 class="footer-widget-title">Our Services</h5>
                         <div class="footer-widget-links">
                             <ul>
-                                <li class="underline"><a href="">Local Travel Car Services</a></li>
-                                <li class="underline"><a href="">Outstation Travel Car Services</a></li>
-                                <li class="underline"><a href="">Airport Pick & Drop</a></li>
-                                <li class="underline"><a href="">Railyway pIck & Drop</a></li>
-                                <li class="underline"><a href="">Outstation Packages for Corporate </a></li>
-                                <li class="underline"><a href="">Outstation Packages for Business </a></li>
+                                <li class="underline"><a href="local.php">Local Travel Car Services</a></li>
+                                <li class="underline"><a href="outstation.php">Outstation Travel Car Services</a></li>
+                                <li class="underline"><a href="airport.php">Airport Pick & Drop</a></li>
+                                <li class="underline"><a href="railway.php">Railyway pIck & Drop</a></li>
+                                <li class="underline"><a href="corporate.php">Outstation Packages for Corporate </a></li>
+                                <li class="underline"><a href="business.php">Outstation Packages for Business </a></li>
                             </ul>
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-3 col-lg-2 col-sm-6">
+                <div class="col-lg-3 col-sm-6">
                     <div class="footer-widget footer-2-col-3">
                         <h5 class="footer-widget-title">Get in Touch</h5>
                         <div class="footer-widget-links">
@@ -72,7 +71,6 @@
                         </div>
                     </div>
                 </div>
-
             </div>
         </div>
     </div>
