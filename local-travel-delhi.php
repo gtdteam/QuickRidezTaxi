@@ -89,7 +89,7 @@
                                     <div class="post-details-blockquote mb-30">
                                         <blockquote>
                                             <h5 class="blockquote-title">From local rides to outstation journeys, airport transfers to corporate packages — we make every trip safe, reliable, and truly memorable.</h5>
-                                            <p class="d-flex justify-content-end"><span>Thomas Jefferson</span></p>
+                                            <p class="d-flex justify-content-end"><span>HariOM Tour & Travels</span></p>
                                         </blockquote>
                                     </div>
                                     <div class="post-details-list-wrap">
@@ -120,12 +120,12 @@
                                 <div class="sidebar-widget widget widget_categories">
                                     <h6 class="sidebar-widget-title small mb-15">Our All Services</h6>
                                     <ul>
-                                        <li class="underline-two"><a href="local.php">Local Travel Car Service</a></li>
-                                        <li class="underline-two"><a href="outstation.php">Outstation Travel Car Service</a></li>
-                                        <li class="underline-two"><a href="airport.php">Airport Pick & Drop Service</a></li>
-                                        <li class="underline-two"><a href="railway.php">Railway Pick & Drop Service</a></li>
-                                        <li class="underline-two"><a href="corporate.php">Outstation Packages For Corporate</a></li>
-                                        <li class="underline-two"><a href="business.php">Outstation Packages For Business</a></li>
+                                        <li class="underline-two"><a href="local-travel-delhi.php">Local Travel Car Service</a></li>
+                                        <li class="underline-two"><a href="outstation-travel-delhi.php">Outstation Travel Car Service</a></li>
+                                        <li class="underline-two"><a href="airport-pick-drop-delhi.php">Airport Pick & Drop Service</a></li>
+                                        <li class="underline-two"><a href="railway-pick-drop-delhi.php">Railway Pick & Drop Service</a></li>
+                                        <li class="underline-two"><a href="corporate-travel-delhi.php">Outstation Packages For Corporate</a></li>
+                                        <li class="underline-two"><a href="business-travel-delhi.php">Outstation Packages For Business</a></li>
                                     </ul>
                                 </div>
                             </div>

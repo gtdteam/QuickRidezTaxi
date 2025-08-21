@@ -17589,7 +17589,7 @@ input:checked + .switch:before {
   background-color: var(--bd-flash-white);
   padding: 0 25px;
   border-radius: 8px;
-  font-weight: 600;
+  font-weight: 500;
   transition: all 0.3s ease-in-out;
   height: 56px;
 }
