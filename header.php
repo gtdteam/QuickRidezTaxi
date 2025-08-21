@@ -119,22 +119,22 @@
                                                 <a href="services.php">Our Services</a>
                                                 <ul class="submenu last-children">
                                                     <li class="menu-item-has-children">
-                                                        <a href="local.php">Local Travel Car Service</a>
+                                                        <a href="local-travel-delhi.php">Local Travel Car Service</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="outstation.php">Outstation Travel Car Service</a>
+                                                        <a href="outstation-travel-delhi.php">Outstation Travel Car Service</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="airport.php">Airport Pick & Drop</a>
+                                                        <a href="airport-pick-drop-delhi.php">Airport Pick & Drop</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="railway.php">Railway Pick & Drop</a>
+                                                        <a href="railway-pick-drop-delhi.php">Railway Pick & Drop</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="corporate.php">Outstation Packages for Corporate</a>
+                                                        <a href="corporate-travel-delhi.php">Outstation Packages for Corporate</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="business.php">Outstation Packages for Business</a>
+                                                        <a href="business-travel-delhi.php">Outstation Packages for Business</a>
                                                     </li>
                                                 </ul>
                                             </li>
