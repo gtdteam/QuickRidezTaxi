@@ -36,7 +36,7 @@
                             <ul>
                                 <li class="underline"><a href="index.php">Home</a></li>
                                 <li class="underline"><a href="about.php">About Us</a></li>
-                                <li class="underline"><a href="services.php">Our Services</a></li>
+                                <li class="underline"><a href="local-travel-delhi.php">Our Services</a></li>
                                 <li class="underline"><a href="fleet.php">Our Fleets</a></li>
                                 <li class="underline"><a href="book.php">Yatra Registration</a></li>
                                 <li class="underline"><a href="contact.php">Contact Us</a></li>
@@ -49,12 +49,12 @@
                         <h5 class="footer-widget-title">Our Services</h5>
                         <div class="footer-widget-links">
                             <ul>
-                                <li class="underline"><a href="local.php">Local Travel Car Services</a></li>
-                                <li class="underline"><a href="outstation.php">Outstation Travel Car Services</a></li>
-                                <li class="underline"><a href="airport.php">Airport Pick & Drop</a></li>
-                                <li class="underline"><a href="railway.php">Railyway pIck & Drop</a></li>
-                                <li class="underline"><a href="corporate.php">Outstation Packages for Corporate </a></li>
-                                <li class="underline"><a href="business.php">Outstation Packages for Business </a></li>
+                                <li class="underline"><a href="local-travel-delhi.php">Local Travel Car Services</a></li>
+                                <li class="underline"><a href="outstation-travel-delhi.php">Outstation Travel Car Services</a></li>
+                                <li class="underline"><a href="airport-pick-drop-delhi.php">Airport Pick & Drop</a></li>
+                                <li class="underline"><a href="railway-pick-drop-delhi.php">Railyway pIck & Drop</a></li>
+                                <li class="underline"><a href="corporate-travel-delhi.php">Outstation Packages for Corporate </a></li>
+                                <li class="underline"><a href="business-travel-delhi.php">Outstation Packages for Business </a></li>
                             </ul>
                         </div>
                     </div>

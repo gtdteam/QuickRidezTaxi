@@ -123,7 +123,7 @@
                                 <p>We also provide customized packages according to your need and some itinerary are planned that are loved by everyone.</p>
                             </div>
                             <div class="travel-btn">
-                                <a href="services.php" class="bd-primary-btn btn-style has-arrow is-bg radius-60">
+                                <a href="about.php" class="bd-primary-btn btn-style has-arrow is-bg radius-60">
                                     <span class="bd-primary-btn-arrow arrow-right"><i class="fa-regular fa-arrow-right"></i></span>
                                     <span class="bd-primary-btn-text">Know More</span>
                                     <span class="bd-primary-btn-circle"></span>
@@ -139,7 +139,7 @@
                                 <div class="travel-wrapper">
                                     <div class="travel-item">
                                         <div class="travel-icon"><span><i class="icon-mountain"></i></span></div>
-                                        <h5 class="travel-title white-text underline-two"><a href="destinations-details-right.html">Religious
+                                        <h5 class="travel-title white-text underline-two"><a href="">Religious
                                                 Tours</a></h5>
                                     </div>
                                 </div>
@@ -148,7 +148,7 @@
                                 <div class="travel-wrapper">
                                     <div class="travel-item">
                                         <div class="travel-icon"><span><i class="icon-adventure"></i></span></div>
-                                        <h5 class="travel-title white-text underline-two"><a href="destinations-details-right.html">Family
+                                        <h5 class="travel-title white-text underline-two"><a href="">Family
                                                 Tours</a></h5>
                                     </div>
                                 </div>
@@ -157,7 +157,7 @@
                                 <div class="travel-wrapper">
                                     <div class="travel-item">
                                         <div class="travel-icon"><span><i class="icon-elephant"></i></span></div>
-                                        <h5 class="travel-title white-text underline-two"><a href="destinations-details-right.html">Wild
+                                        <h5 class="travel-title white-text underline-two"><a href="">Wild
                                                 Life
                                                 Tours</a></h5>
                                     </div>
@@ -167,7 +167,7 @@
                                 <div class="travel-wrapper">
                                     <div class="travel-item">
                                         <div class="travel-icon"><span><i class="icon-gas-balloon"></i></span></div>
-                                        <h5 class="travel-title white-text underline-two"><a href="destinations-details-right.html">Adventure
+                                        <h5 class="travel-title white-text underline-two"><a href="">Adventure
                                                 Tours</a></h5>
                                     </div>
                                 </div>

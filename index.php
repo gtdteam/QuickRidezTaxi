@@ -1085,7 +1085,7 @@
                                 <div class="accordion-item">
                                     <h6 class="accordion-header" id="headingFour">
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                            <span>Q4:</span> Are your drivers verified and professional?</button>
+                                            <span>Q4:</span> Are HariOM drivers verified and professional?</button>
                                     </h6>
                                     <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExampleThree">
                                         <div class="accordion-body">Absolutely. All our drivers are verified, experienced, and trained to provide safe, comfortable, and punctual travel services.</div>
@@ -1103,7 +1103,7 @@
                                 <div class="accordion-item">
                                     <h6 class="accordion-header" id="headingSix">
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-                                            <span>Q6:</span> Can I get customized travel packages with hariOM?</button>
+                                            <span>Q6:</span> Can I get customized travel packages with HariOM?</button>
                                     </h6>
                                     <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#accordionExampleThree">
                                         <div class="accordion-body">Yes, we design 100% customized travel packages based on your schedule, destination, and requirements for both personal and corporate travel.</div>
