@@ -6405,8 +6405,8 @@ input:checked + .switch:before {
 /*  3.1.2 banner Style 2
 /*----------------------------------------*/
 .banner-two-content {
-  padding-top: 235px;
-  padding-bottom: 410px;
+  padding-top: 200px;
+  padding-bottom: 200px;
   text-align: center;
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px) {

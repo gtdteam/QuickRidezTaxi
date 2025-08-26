@@ -72,7 +72,7 @@
 
                     <div class="swiper-slide">
                         <div class="banner-slider-wrapper">
-                            <div class="banner-two-image" data-background="images/banner-1.png">
+                            <div class="banner-two-image" data-background="images/ban/2.png">
                             </div>
                             <div class="container">
                                 <div class="row justify-content-center">
