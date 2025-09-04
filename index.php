@@ -76,7 +76,7 @@
                             </div>
                             <div class="container">
                                 <div class="row justify-content-center">
-                                    <div class="col-xxl-9 col-xl-9 col-lg-10">
+                                    <div class="col-xl-9 col-lg-10">
                                         <div class="banner-two-content">
                                             <h1 class="banner-title medium fw-7 mb-20 white-text">
                                                 Best Travels Agency in <span class="yellow-shape">Delhi <img
@@ -96,14 +96,14 @@
                             </div>
                             <div class="container">
                                 <div class="row justify-content-center">
-                                    <div class="col-xxl-9 col-xl-9 col-lg-10">
+                                    <div class="col-xl-9 col-lg-10">
                                         <div class="banner-two-content">
                                             <h1 class="banner-title medium fw-7 mb-20 white-text">
-                                                We go beyond travel by offering dedicated assistance for
-                                                <span class="yellow-shape">Char Dham Yatra Packages
-                                                    <img src="images/yellow-shape.png" alt="yellow-shape"></span><br>HariOM Tour & Travels
+                                                We go beyond travel by  
+                                                <span class="yellow-shape">offering
+                                                    <img src="images/yellow-shape.png" alt="yellow-shape"></span><br>Char Dham Yatra Packages
                                             </h1>
-                                            <p class="banner-description mb-20">We are a passionate travel agency offering professional tour and travel services across India. </p>
+                                            <p class="banner-description mb-20">Dedicated assistance for mandatory yatra registrations required by various pilgrimage destinations.  </p>
                                         </div>
                                     </div>
                                 </div>
