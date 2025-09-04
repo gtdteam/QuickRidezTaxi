@@ -180,7 +180,7 @@
                     </div>
                 </div>
                 <div class="row gy-24">
-                    <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-6">
+                    <div class="col-xl-4 col-lg-6 col-md-6">
                         <div class="tour-wrapper style-one">
                             <div class="p-relative">
                                 <div class="tour-thumb image-overly">
@@ -233,7 +233,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-6">
+                    <div class="col-xl-4 col-lg-6 col-md-6">
                         <div class="tour-wrapper style-one">
                             <div class="p-relative">
                                 <div class="tour-thumb image-overly">
@@ -286,7 +286,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-6">
+                    <div class="col-xl-4 col-lg-6 col-md-6">
                         <div class="tour-wrapper style-one">
                             <div class="p-relative">
                                 <div class="tour-thumb image-overly">
@@ -339,7 +339,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-6">
+                    <div class="col-xl-4 col-lg-6 col-md-6">
                         <div class="tour-wrapper style-one">
                             <div class="p-relative">
                                 <div class="tour-thumb image-overly">
@@ -392,7 +392,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-6">
+                    <div class="col-xl-4 col-lg-6 col-md-6">
                         <div class="tour-wrapper style-one">
                             <div class="p-relative">
                                 <div class="tour-thumb image-overly">
@@ -445,7 +445,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-6">
+                    <div class="col-xl-4 col-lg-6 col-md-6">
                         <div class="tour-wrapper style-one">
                             <div class="p-relative">
                                 <div class="tour-thumb image-overly">
@@ -685,7 +685,7 @@
                     </div>
                 </div>
                 <div class="row gy-24">
-                    <div class="col-xxl-3 col-xl-3 col-lg-6 col-md-6 wow bdFadeInUp" data-wow-delay=".3s">
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow bdFadeInUp" data-wow-delay=".3s">
                         <div class="chose-wrapper">
                             <div class="chose-item">
                                 <div class="chose-icon"><span><i class="fa-regular fa-user"></i></span></div>
@@ -694,16 +694,16 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-3 col-xl-3 col-lg-6 col-md-6 wow bdFadeInUp" data-wow-delay=".4s">
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow bdFadeInUp" data-wow-delay=".4s">
                         <div class="chose-wrapper">
                             <div class="chose-item">
                                 <div class="chose-icon"><i class="icon-hourglass"></i></div>
                                 <h6 class="chose-title">Budget-Friendly & Luxury Options</h6>
-                                <p class="chose-desc">Choose from economy to luxury cars at affordable rates, tailored for your travel comfort and budget.</p>
+                                <p class="chose-desc">Choose from economy to luxury cars at affordable rates, tailored for your comfort and budget.</p>
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-3 col-xl-3 col-lg-6 col-md-6 wow bdFadeInUp" data-wow-delay=".5s">
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow bdFadeInUp" data-wow-delay=".5s">
                         <div class="chose-wrapper">
                             <div class="chose-item">
                                 <div class="chose-icon"><i class="fa-sharp fa-light fa-face-smile"></i></div>
@@ -712,12 +712,12 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-3 col-xl-3 col-lg-6 col-md-6 wow bdFadeInUp" data-wow-delay=".6s">
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow bdFadeInUp" data-wow-delay=".6s">
                         <div class="chose-wrapper">
                             <div class="chose-item">
                                 <div class="chose-icon"><i class="fa-sharp fa-regular fa-lock"></i></div>
                                 <h6 class="chose-title">Transparent Pricing & No Hidden Charge</h6>
-                                <p class="chose-desc">We offer transparent pricing with detailed billing, so you pay exactly what you see, no hidden charges, ever.</p>
+                                <p class="chose-desc">We offer transparent pricing with detailed billing, so you pay exactly what you see, no hidden charges.</p>
                             </div>
                         </div>
                     </div>
