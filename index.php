@@ -72,7 +72,7 @@
 
                     <div class="swiper-slide">
                         <div class="banner-slider-wrapper">
-                            <div class="banner-two-image" data-background="images/ban/2.png">
+                            <div class="banner-two-image" data-background="images/slider-1.png">
                             </div>
                             <div class="container">
                                 <div class="row justify-content-center">
@@ -81,6 +81,27 @@
                                             <h1 class="banner-title medium fw-7 mb-20 white-text">
                                                 Best Travels Agency in <span class="yellow-shape">Delhi <img
                                                         src="images/yellow-shape.png" alt="yellow-shape"></span><br>HariOM Tour & Travels
+                                            </h1>
+                                            <p class="banner-description mb-20">We are a passionate travel agency offering professional tour and travel services across India. </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="banner-slider-wrapper">
+                            <div class="banner-two-image" data-background="images/slider-2.png">
+                            </div>
+                            <div class="container">
+                                <div class="row justify-content-center">
+                                    <div class="col-xxl-9 col-xl-9 col-lg-10">
+                                        <div class="banner-two-content">
+                                            <h1 class="banner-title medium fw-7 mb-20 white-text">
+                                                We go beyond travel by offering dedicated assistance for
+                                                <span class="yellow-shape">Char Dham Yatra Packages
+                                                    <img src="images/yellow-shape.png" alt="yellow-shape"></span><br>HariOM Tour & Travels
                                             </h1>
                                             <p class="banner-description mb-20">We are a passionate travel agency offering professional tour and travel services across India. </p>
                                         </div>
@@ -109,7 +130,7 @@
                                 <img src="images/about-2.png" alt="image">
                             </div>
                             <div class="about-thumb-two">
-                                <img src="images/about-1.png" alt="image">
+                                <img src="images/about.jpeg" alt="image">
                             </div>
                             <div class="about-icon-badge">
                                 <span><i class="icon-world"></i></span>
@@ -742,11 +763,10 @@
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹13/KM</li>
-                                        <li>Minimum - 300km/Day</li>
-                                        <li>Extra Kiloeters - ₹20/KM</li>
-                                        <li>After 10pm charges - ₹300</li>
-                                        <li class="">Toll & Parking fee, GST charges, permit/ state tax extra as actual</li>
+                                        <li>Starting Price - ₹12/KM</li>
+                                        <li>Minimum - 250km/Day</li>
+                                        <li>Driver's Allowance - ₹400/Day</li>
+                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -768,11 +788,10 @@
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹13/KM</li>
-                                        <li>Minimum - 300km/Day</li>
-                                        <li>Extra Kiloeters - ₹20/KM</li>
-                                        <li>After 10pm charges - ₹300</li>
-                                        <li class="">Toll & Parking fee, GST charges, permit/ state tax extra as actual</li>
+                                        <li>Starting Price - ₹12/KM</li>
+                                        <li>Minimum - 250km/Day</li>
+                                        <li>Driver's Allowance - ₹400/Day</li>
+                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -793,12 +812,11 @@
                                 <h5 class="pb-4 text-center">Innova Crysta</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹13/KM</li>
-                                        <li>Minimum - 300km/Day</li>
-                                        <li>Extra Kiloeters - ₹20/KM</li>
-                                        <li>After 10pm charges - ₹300</li>
-                                        <li class="">Toll & Parking fee, GST charges, permit/ state tax extra as actual</li>
+                                        <li>Seating Capacity - 7 + 1</li>
+                                        <li>Starting Price - ₹20/KM</li>
+                                        <li>Minimum - 250km/Day</li>
+                                        <li>Driver's Allowance - ₹400/Day</li>
+                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -819,12 +837,11 @@
                                 <h5 class="pb-4 text-center">Rumion</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹13/KM</li>
-                                        <li>Minimum - 300km/Day</li>
-                                        <li>Extra Kiloeters - ₹20/KM</li>
-                                        <li>After 10pm charges - ₹300</li>
-                                        <li class="">Toll & Parking fee, GST charges, permit/ state tax extra as actual</li>
+                                        <li>Seating Capacity - 6 + 1</li>
+                                        <li>Starting Price - ₹14/KM</li>
+                                        <li>Minimum - 250km/Day</li>
+                                        <li>Driver's Allowance - ₹400/Day</li>
+                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -845,12 +862,11 @@
                                 <h5 class="pb-4 text-center">KIA Carens</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹13/KM</li>
-                                        <li>Minimum - 300km/Day</li>
-                                        <li>Extra Kiloeters - ₹20/KM</li>
-                                        <li>After 10pm charges - ₹300</li>
-                                        <li class="">Toll & Parking fee, GST charges, permit/ state tax extra as actual</li>
+                                        <li>Seating Capacity - 6 + 1</li>
+                                        <li>Starting Price - ₹14/KM</li>
+                                        <li>Minimum - 250km/Day</li>
+                                        <li>Driver's Allowance - ₹400/Day</li>
+                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -871,12 +887,11 @@
                                 <h5 class="pb-4 text-center">XL6</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹13/KM</li>
-                                        <li>Minimum - 300km/Day</li>
-                                        <li>Extra Kiloeters - ₹20/KM</li>
-                                        <li>After 10pm charges - ₹300</li>
-                                        <li class="">Toll & Parking fee, GST charges, permit/ state tax extra as actual</li>
+                                        <li>Seating Capacity - 6 + 1</li>
+                                        <li>Starting Price - ₹14/KM</li>
+                                        <li>Minimum - 250km/Day</li>
+                                        <li>Driver's Allowance - ₹400/Day</li>
+                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -897,12 +912,36 @@
                                 <h5 class="pb-4 text-center">Ertiga</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹13/KM</li>
-                                        <li>Minimum - 300km/Day</li>
-                                        <li>Extra Kiloeters - ₹20/KM</li>
-                                        <li>After 10pm charges - ₹300</li>
-                                        <li class="">Toll & Parking fee, GST charges, permit/ state tax extra as actual</li>
+                                        <li>Seating Capacity - 6 + 1</li>
+                                        <li>Starting Price - ₹14/KM</li>
+                                        <li>Minimum - 250km/Day</li>
+                                        <li>Driver's Allowance - ₹400/Day</li>
+                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
+                                    </ul>
+                                </div>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/9.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Tata Winger</h5>
+                                <div class="pricing-content-list">
+                                    <ul>
+                                        <li>Seating Capacity - 15 + 1</li>
+                                        <li>Customized packages available</li>
+                                        <li>Reasonable packages available</li>
+                                        <li><b>More Deals just for you</b></li>
+                                        <li>Toll & Parking fee, State tax, extra as actual</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -923,12 +962,11 @@
                                 <h5 class="pb-4 text-center">Urbania Tempo Traveler</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹13/KM</li>
-                                        <li>Minimum - 300km/Day</li>
-                                        <li>Extra Kiloeters - ₹20/KM</li>
-                                        <li>After 10pm charges - ₹300</li>
-                                        <li class="">Toll & Parking fee, GST charges, permit/ state tax extra as actual</li>
+                                        <li>Seating Capacity - 12+1, 16+1 , 20+1</li>
+                                        <li>Customized packages available</li>
+                                        <li>Reasonable packages available</li>
+                                        <li><b>More Deals just for you</b></li>
+                                        <li>Toll & Parking fee, State tax, extra as actual</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
