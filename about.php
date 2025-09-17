@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>HariOM Tour and Travels - Best Travel Agency in DD </title>
+    <title>Best Taxi service in Goa - yuvraj Taxi Service </title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" type="image/x-icon" href="images/favicon.svg">
@@ -56,16 +56,16 @@
                 <div class="row gy-24 justify-content-between">
                     <div class="col-xl-6 col-lg-7 col-md-12">
                         <div class="about-thumb-wrapper about-style-three">
-                            <div class="about-thumb-seven wow img-custom-anim-left" style="visibility: visible; animation-name: img-anim-left;"><img src="images/about-inner-1.png" alt="image"></div>
-                            <div class="about-thumb-eight wow img-custom-anim-right" style="visibility: visible; animation-name: img-anim-right;"><img src="images/about-inner-2.png" alt="image"></div>
+                            <div class="about-thumb-seven wow img-custom-anim-left" style="visibility: visible; animation-name: img-anim-left;"><img src="images/about-1.png" alt="image"></div>
+                            <div class="about-thumb-eight wow img-custom-anim-right" style="visibility: visible; animation-name: img-anim-right;"><img src="images/about-1.png" alt="image"></div>
                         </div>
                     </div>
                     <div class="col-xl-6 col-lg-5 col-md-12">
                         <div class="about-content-wrapper">
                             <div class="section-title-wrapper mb-35">
-                                <span class="section-subtitle mb-15">About HariOM Tour & Travels</span>
-                                <h2 class="section-title mb-20">Best Travel Agency in Delhi</h2>
-                                <p>We are a professional tour and travel service agency based in Delhi, specializing in local travel, outstation car rentals, airport pick & drop, and corporate travel packages. With years of experience in the travel industry, we have built a reputation for providing safe, reliable, and affordable travel solutions for individuals, families, and businesses.
+                                <span class="section-subtitle mb-15">About Yuvraj Taxi Service</span>
+                                <h2 class="section-title mb-20">Best Travel Agency in Goa</h2>
+                                <p>Yuvraj Taxi Service was founded with a simple mission—to make travel in Goa easy, safe, and affordable. From airport pickups to sightseeing tours, we have served hundreds of happy customers, earning a reputation for punctuality and professionalism. Our commitment to transparent pricing and exceptional customer service has made us a trusted name for both tourists and locals.
                                 </p>
                             </div>
                             <div class="about-feature-list">
@@ -101,8 +101,8 @@
                     <div class="col-xl-12 col-lg-12 col-md-12">
                         <div class="about-content-wrapper">
                             <div class="section-title-wrapper mb-35">
-                                <p>Our services cover Delhi NCR and major cities across India, including Agra, Jaipur, Chandigarh, Dehradun, Haridwar, Amritsar, Manali, Shimla, Lucknow, and more. Whether you need a comfortable sedan for city rides, an SUV for a weekend getaway, or a luxury car for business travel, we have the perfect vehicle for every need. We work with verified drivers and trusted travel partners, ensuring safety, punctuality, and professionalism at every step. Our transparent pricing, customized itineraries, and 24x7 customer support make us the go-to choice for travelers seeking a hassle-free experience.</p>
-                                <p>At HariOM Tour & Travels, our mission is simple — to make your journeys comfortable, affordable, and memorable. From the moment you book with us to the end of your trip, we ensure a smooth, enjoyable, and stress-free travel experience.</p>
+                                <p>We offer a diverse fleet of well-maintained vehicles, including sedans, SUVs, luxury cars, and tempo travellers. Every vehicle is regularly cleaned and serviced, ensuring a comfortable journey for solo travelers, families, and groups. Our drivers are experienced locals who know Goa’s roads and hidden gems, making every trip both convenient and memorable.</p>
+                                <p>At Yuvraj Taxi Service, customer satisfaction is our priority. Whether you’re planning a weekend getaway, corporate travel, or an outstation trip, we tailor our services to meet your needs. By combining technology for easy online bookings with friendly, on-ground assistance, we ensure your experience in Goa is smooth, enjoyable, and unforgettable.</p>
                             </div>
                         </div>
                     </div>
@@ -110,7 +110,7 @@
             </div>
         </section>
 
-        <section class="bd-travel-area theme-bg-secondary section-space p-relative">
+        <!-- <section class="bd-travel-area theme-bg-secondary section-space p-relative">
             <div class="container">
                 <div class="row gy-24 align-items-center justify-content-between">
                     <div class="col-xl-6 col-lg-6">
@@ -176,9 +176,9 @@
                     </div>
                 </div>
             </div>
-        </section>
+        </section> -->
 
-        <div class="bd-instagram-area pt-100">
+        <!-- <div class="bd-instagram-area pt-100">
             <div class="swiper instagram-slide-activation">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
@@ -239,105 +239,112 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div> -->
 
-        <section class="bd-testimonial-area section-space">
+        <section class="bd-testimonial-area testimonial-space section-space-top flash-white p-relative">
             <div class="container">
-                <div class="row gy-24 align-items-center justify-content-center section-title-space">
-                    <div class="col-lg-6 col-md-8">
-                        <div class="section-title-wrapper text-center">
+                <div class="row gy-24 align-items-center text-center justify-content-center section-title-space">
+                    <div class="col-xl-6">
+                        <div class="section-title-wrapper">
                             <span class="section-subtitle mb-10">Testimonials</span>
-                            <h2 class="section-title">Our Client Testimonials</h2>
+                            <h2 class="section-title">Customers Feedback</h2>
                         </div>
                     </div>
                 </div>
-                <div class="row gy-24 justify-content-between">
-                    <div class="col-xxl-4 col-xl-4 col-lg-4">
-                        <div class="testimonial-wrapper testimonial-style-three">
-                            <div class="testimonial-content p-relative">
-                                <div class="testimonial-avatar flex-wrap mb-25">
-                                    <div class="testimonial-avatar-wrap">
-                                        <div class="avatar-thumb">
-                                            <img src="images/01.png" alt="">
+            </div>
+            <div class="container-fluid">
+                <div class="swiper testimonial-active-two">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testimonial-wrapper testimonial-style-two">
+                                <div class="testimonial-content p-relative">
+                                    <div class="testimonial-avatar flex-wrap">
+                                        <div class="testimonial-avatar-wrap">
+                                            <div class="avatar-thumb">
+                                                <img src="images/user.png" alt="">
+                                            </div>
+                                            <div class="avatar-meta">
+                                                <h6 class="avatar-meta-title">Seema Jagtiani</h6>
+                                            </div>
                                         </div>
-                                        <div class="avatar-meta">
-                                            <h6 class="avatar-meta-title">Seema Jagtiani</h6>
+                                        <div class="avatar-rating p-relative">
+                                            <div class="fs-14 d-flex rating-color">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                            <div class="testimonial-quot">
+                                                <img src="images/quot-shape-2.png" alt="shape">
+                                            </div>
                                         </div>
                                     </div>
-                                    <div class="testimonial-quot-icon">
-                                        <i class="fa-solid fa-quote-right"></i>
-                                    </div>
+                                    <p class="testimonial-desc">Had a wonderful experience with the super professional service. The driver was very punctual very courteous and very knowledgeable help us a lot in our visit.</p>
                                 </div>
-                                <p class="testimonial-desc" data-max-words="7">Had a wonderful experience with the super professional service. The driver was very punctual very courteous and very knowledgeable help us a lot in our visit over here.</p>
-                                <div class="avatar-rating p-relative">
-                                    <div class="fs-14 d-flex rating-color">
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-wrapper testimonial-style-two">
+                                <div class="testimonial-content p-relative">
+                                    <div class="testimonial-avatar flex-wrap">
+                                        <div class="testimonial-avatar-wrap">
+                                            <div class="avatar-thumb">
+                                                <img src="images/user.png" alt="">
+                                            </div>
+                                            <div class="avatar-meta">
+                                                <h6 class="avatar-meta-title">Raj Kumar</h6>
+                                            </div>
+                                        </div>
+                                        <div class="avatar-rating p-relative">
+                                            <div class="fs-14 d-flex rating-color">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                            <div class="testimonial-quot">
+                                                <img src="images/quot-shape-2.png" alt="shape">
+                                            </div>
+                                        </div>
                                     </div>
+                                    <p class="testimonial-desc">Awesome experience They have well maintained and comfortable cars, You should definitely try once for better experience</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-wrapper testimonial-style-two">
+                                <div class="testimonial-content p-relative">
+                                    <div class="testimonial-avatar flex-wrap">
+                                        <div class="testimonial-avatar-wrap">
+                                            <div class="avatar-thumb">
+                                                <img src="images/user.png" alt="">
+                                            </div>
+                                            <div class="avatar-meta">
+                                                <h6 class="avatar-meta-title">Jai Sharma</h6>
+                                            </div>
+                                        </div>
+                                        <div class="avatar-rating p-relative">
+                                            <div class="fs-14 d-flex rating-color">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                            <div class="testimonial-quot">
+                                                <img src="images/quot-shape-2.png" alt="shape">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="testimonial-desc">Excellent service! I had a fantastic experience with my booking. Highly recommended</p>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-xxl-4 col-xl-4 col-lg-4">
-                        <div class="testimonial-wrapper testimonial-style-three">
-                            <div class="testimonial-content p-relative">
-                                <div class="testimonial-avatar flex-wrap mb-25">
-                                    <div class="testimonial-avatar-wrap">
-                                        <div class="avatar-thumb">
-                                            <img src="images/02.png" alt="">
-                                        </div>
-                                        <div class="avatar-meta">
-                                            <h6 class="avatar-meta-title">MR. KRRISH</h6>
-                                        </div>
-                                    </div>
-                                    <div class="testimonial-quot-icon">
-                                        <i class="fa-solid fa-quote-right"></i>
-                                    </div>
-                                </div>
-                                <p class="testimonial-desc" data-max-words="7">Awesome experience ❤️They have well maintained and comfortable cars❤️You should definitely try once for better experience 💯</p>
-                                <div class="avatar-rating p-relative">
-                                    <div class="fs-14 d-flex rating-color">
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xxl-4 col-xl-4 col-lg-4">
-                        <div class="testimonial-wrapper testimonial-style-three">
-                            <div class="testimonial-content p-relative">
-                                <div class="testimonial-avatar flex-wrap mb-25">
-                                    <div class="testimonial-avatar-wrap">
-                                        <div class="avatar-thumb">
-                                            <img src="images/03.png" alt="">
-                                        </div>
-                                        <div class="avatar-meta">
-                                            <h6 class="avatar-meta-title">Deepali Aggarwal</h6>
-                                        </div>
-                                    </div>
-                                    <div class="testimonial-quot-icon">
-                                        <i class="fa-solid fa-quote-right"></i>
-                                    </div>
-                                </div>
-                                <p class="testimonial-desc" data-max-words="7">Excellent service! I had a fantastic experience with my booking. Highly recommended</p>
-                                <div class="avatar-rating p-relative">
-                                    <div class="fs-14 d-flex rating-color">
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                        <i class="fa-solid fa-star"></i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="slider-pagination-wrapper">
+                        <div class="slider-pagination bd-pagination mt-50 justify-content-center"></div>
                     </div>
                 </div>
             </div>

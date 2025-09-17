@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>HariOM Tour and Travels - Best Travel Agency in DD </title>
+    <title>Best Taxi service in Goa - yuvraj Taxi Service </title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" type="image/x-icon" href="images/favicon.svg">
@@ -54,28 +54,32 @@
         <section class="bd-activities-area section-space flash-white p-relative">
             <div class="container">
 
-                <div class="row gy-24">
+      <div class="row gy-24">
 
                     <div class="col-xl-4 col-lg-4 col-md-12">
                         <div class="pricing-wrapper pricing-style">
                             <div class="pricing-thumb-wrapper position-relative">
                                 <div class="pricing-thumb">
-                                    <img src="images/car/1.png" alt="image">
+                                    <img src="images/car/car-1.png" alt="image">
                                 </div>
                             </div>
                             <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Maruti Dzire</h5>
+                                <h5 class="pb-4 text-center">Baleno</h5>
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹12/KM</li>
-                                        <li>Minimum - 250km/Day</li>
-                                        <li>Driver's Allowance - ₹400/Day</li>
-                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
                                 </div>
                             </div>
                         </div>
@@ -85,147 +89,26 @@
                         <div class="pricing-wrapper pricing-style">
                             <div class="pricing-thumb-wrapper position-relative">
                                 <div class="pricing-thumb">
-                                    <img src="images/car/2.png" alt="image">
-                                </div>
-                            </div>
-                            <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Hyundai Verna</h5>
-                                <div class="pricing-content-list">
-                                    <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>Starting Price - ₹12/KM</li>
-                                        <li>Minimum - 250km/Day</li>
-                                        <li>Driver's Allowance - ₹400/Day</li>
-                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
-                                    </ul>
-                                </div>
-                                <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-xl-4 col-lg-4 col-md-12">
-                        <div class="pricing-wrapper pricing-style">
-                            <div class="pricing-thumb-wrapper position-relative">
-                                <div class="pricing-thumb">
-                                    <img src="images/car/3.png" alt="image">
-                                </div>
-                            </div>
-                            <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Innova Crysta</h5>
-                                <div class="pricing-content-list">
-                                    <ul>
-                                        <li>Seating Capacity - 7 + 1</li>
-                                        <li>Starting Price - ₹20/KM</li>
-                                        <li>Minimum - 250km/Day</li>
-                                        <li>Driver's Allowance - ₹400/Day</li>
-                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
-                                    </ul>
-                                </div>
-                                <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-xl-4 col-lg-4 col-md-12">
-                        <div class="pricing-wrapper pricing-style">
-                            <div class="pricing-thumb-wrapper position-relative">
-                                <div class="pricing-thumb">
-                                    <img src="images/car/4.png" alt="image">
-                                </div>
-                            </div>
-                            <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Rumion</h5>
-                                <div class="pricing-content-list">
-                                    <ul>
-                                        <li>Seating Capacity - 6 + 1</li>
-                                        <li>Starting Price - ₹14/KM</li>
-                                        <li>Minimum - 250km/Day</li>
-                                        <li>Driver's Allowance - ₹400/Day</li>
-                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
-                                    </ul>
-                                </div>
-                                <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-xl-4 col-lg-4 col-md-12">
-                        <div class="pricing-wrapper pricing-style">
-                            <div class="pricing-thumb-wrapper position-relative">
-                                <div class="pricing-thumb">
-                                    <img src="images/car/5.png" alt="image">
-                                </div>
-                            </div>
-                            <div class="pricing-content">
-                                <h5 class="pb-4 text-center">KIA Carens</h5>
-                                <div class="pricing-content-list">
-                                    <ul>
-                                        <li>Seating Capacity - 6 + 1</li>
-                                        <li>Starting Price - ₹14/KM</li>
-                                        <li>Minimum - 250km/Day</li>
-                                        <li>Driver's Allowance - ₹400/Day</li>
-                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
-                                    </ul>
-                                </div>
-                                <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-xl-4 col-lg-4 col-md-12">
-                        <div class="pricing-wrapper pricing-style">
-                            <div class="pricing-thumb-wrapper position-relative">
-                                <div class="pricing-thumb">
-                                    <img src="images/car/6.png" alt="image">
-                                </div>
-                            </div>
-                            <div class="pricing-content">
-                                <h5 class="pb-4 text-center">XL6</h5>
-                                <div class="pricing-content-list">
-                                    <ul>
-                                        <li>Seating Capacity - 6 + 1</li>
-                                        <li>Starting Price - ₹14/KM</li>
-                                        <li>Minimum - 250km/Day</li>
-                                        <li>Driver's Allowance - ₹400/Day</li>
-                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
-                                    </ul>
-                                </div>
-                                <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-xl-4 col-lg-4 col-md-12">
-                        <div class="pricing-wrapper pricing-style">
-                            <div class="pricing-thumb-wrapper position-relative">
-                                <div class="pricing-thumb">
-                                    <img src="images/car/7.png" alt="image">
+                                    <img src="images/car/car-2.png" alt="image">
                                 </div>
                             </div>
                             <div class="pricing-content">
                                 <h5 class="pb-4 text-center">Ertiga</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 6 + 1</li>
-                                        <li>Starting Price - ₹14/KM</li>
-                                        <li>Minimum - 250km/Day</li>
-                                        <li>Driver's Allowance - ₹400/Day</li>
-                                        <li class="">Toll & Parking fee, State tax, extra as actual</li>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
                                 </div>
                             </div>
                         </div>
@@ -235,19 +118,26 @@
                         <div class="pricing-wrapper pricing-style">
                             <div class="pricing-thumb-wrapper position-relative">
                                 <div class="pricing-thumb">
-                                    <img src="images/car/9.png" alt="image">
+                                    <img src="images/car/car-3.png" alt="image">
                                 </div>
                             </div>
                             <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Tata Winger</h5>
+                                <h5 class="pb-4 text-center">Innova</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 15 + 1</li>
-                                        <li>Customized and reasonable packages available just for you</li>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
                                 </div>
                             </div>
                         </div>
@@ -257,19 +147,171 @@
                         <div class="pricing-wrapper pricing-style">
                             <div class="pricing-thumb-wrapper position-relative">
                                 <div class="pricing-thumb">
-                                    <img src="images/car/8.png" alt="image">
+                                    <img src="images/car/car-4.png" alt="image">
                                 </div>
                             </div>
                             <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Urbania Tempo Traveler</h5>
+                                <h5 class="pb-4 text-center">Innova Crysta</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 12+1, 16+1 , 20+1</li>
-                                        <li>Customized and reasonable packages available just for you</li>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="">Book Now</a>
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/car-5.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Innova Hycross</h5>
+                                <div class="pricing-content-list">
+                                    <ul>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
+                                    </ul>
+                                </div>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/car-6.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Winger 15 seater</h5>
+                                <div class="pricing-content-list">
+                                    <ul>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
+                                    </ul>
+                                </div>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/car-7.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Tempo traveler 15+1</h5>
+                                <div class="pricing-content-list">
+                                    <ul>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
+                                    </ul>
+                                </div>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/car-8.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Tempo traveler 20+1</h5>
+                                <div class="pricing-content-list">
+                                    <ul>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
+                                    </ul>
+                                </div>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/car-9.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Tempo traveler 25+1</h5>
+                                <div class="pricing-content-list">
+                                    <ul>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Extra km - ₹30/km above 80kms</li>
+                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
+                                    </ul>
+                                </div>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
                                 </div>
                             </div>
                         </div>
