@@ -5,18 +5,7 @@
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>HariOM Tour & Travels – Local & Outstation Car Rental Services in Delhi NCR </title>
-    <meta name="description" content="Book affordable car travel services in Delhi with HariOM Tour & Travels. Local rides, outstation trips, airport & railway transfers, and corporate travel packages available 24x7.">
-    <meta name="robots" content="index, follow" />
-    <!-- <link rel="canonical" href="https://www.example.com/on-page-seo-guide" /> -->
-    <meta property="og:title" content="HariOM Tour & Travels – Local & Outstation Car Rental Services in Delhi NCR" />
-    <meta property="og:description" content="Book affordable car travel services in Delhi with HariOM Tour & Travels. Local rides, outstation trips, airport & railway transfers, and corporate travel packages available 24x7." />
-    <!-- <meta property="og:image" content="https://www.example.com/images/seo-guide.jpg" /> -->
-    <!-- <meta property="og:url" content="https://www.example.com/on-page-seo-guide" /> -->
-    <meta property="og:type" content="article" />
-    <!-- <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Ultimate Guide to On-Page SEO" />
-    <meta name="twitter:description" content="Learn on-page SEO best practices with real examples." />
-    <meta name="twitter:image" content="https://www.example.com/images/seo-guide.jpg" /> -->
+    <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" type="image/x-icon" href="images/favicon.svg">
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -32,32 +21,6 @@
     <link rel="stylesheet" href="css/icomoon.css">
     <link rel="stylesheet" href="css/spacing.css">
     <link rel="stylesheet" href="css/main.css">
-
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "TravelAgency",
-            "name": "HariOM Tour & Travels",
-            "url": "https://www.HariOMTravel.com",
-            "logo": "https://www.HariOMTravel.com/logo.png",
-            "image": "https://www.HariOMTravel.com/banner.jpg",
-            "description": "HariOM Tour & Travels offers local, outstation, airport, railway, corporate, and business travel car services in Delhi NCR.",
-            "telephone": "+91-9818985281",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": " Block BG-5/65 Paschim Vihar",
-                "addressLocality": "Delhi",
-                "addressRegion": "Delhi NCR",
-                "postalCode": "110063",
-                "addressCountry": "IN"
-            },
-            "sameAs": [
-                "https://www.facebook.com/hariomtours",
-                "https://www.instagram.com/hariomtours"
-            ]
-        }
-    </script>
-
 </head>
 
 <body>
@@ -79,10 +42,10 @@
                                     <div class="col-xl-9 col-lg-10">
                                         <div class="banner-two-content">
                                             <h1 class="banner-title medium fw-7 mb-20 white-text">
-                                                Best Travels Agency in <span class="yellow-shape">Delhi <img
-                                                        src="images/yellow-shape.png" alt="yellow-shape"></span><br>HariOM Tour & Travels
+                                                Best Taxi Services in <span class="yellow-shape">Goa <img
+                                                        src="images/yellow-shape.png" alt="yellow-shape"></span><br>Yuvraj Taxi Services
                                             </h1>
-                                            <p class="banner-description mb-20">We are a passionate travel agency offering professional tour and travel services across India. </p>
+                                            <p class="banner-description mb-20">Airport transfers, sightseeing tours, and outstation trips at unbeatable prices. Clean cars. Trusted drivers. </p>
                                         </div>
                                     </div>
                                 </div>
@@ -99,11 +62,11 @@
                                     <div class="col-xl-9 col-lg-10">
                                         <div class="banner-two-content">
                                             <h1 class="banner-title medium fw-7 mb-20 white-text">
-                                                We go beyond travel by  
-                                                <span class="yellow-shape">offering
-                                                    <img src="images/yellow-shape.png" alt="yellow-shape"></span><br>Char Dham Yatra Packages
+                                                4/7 Online Taxi Booking
+                                                <span class="yellow-shape">Anywhere
+                                                    <img src="images/yellow-shape.png" alt="yellow-shape"></span><br>in Goa
                                             </h1>
-                                            <p class="banner-description mb-20">Dedicated assistance for mandatory yatra registrations required by various pilgrimage destinations.  </p>
+                                            <p class="banner-description mb-20">Easy booking, transparent fares, and professional drivers for hassle-free travel across Goa.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -127,7 +90,7 @@
                     <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 wow bdFadeInLeft" style="visibility: visible; animation-name: bdFadeInLeft;">
                         <div class="about-thumb-wrap about-style-two">
                             <div class="about-thumb-one">
-                                <img src="images/about-2.png" alt="image">
+                                <img src="images/about-1.png" alt="image">
                             </div>
                             <div class="about-thumb-two">
                                 <img src="images/about.jpeg" alt="image">
@@ -140,7 +103,7 @@
                             </div>
                             <div class="about-experience">
                                 <h2 class="about-experience-title">
-                                    16
+                                    10
                                 </h2>
                                 <span class="about-experience-subtitle">Years of <br> Experience</span>
                             </div>
@@ -149,12 +112,12 @@
                     <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12">
                         <div class="section-title-wrapper mb-35">
                             <span class="section-subtitle mb-15">About Us</span>
-                            <h2 class="section-title mb-20">Your Trusted Travel Partner for Seamless Journeys</h2>
+                            <h2 class="section-title mb-20">Choose from the Best Cabs in North Goa - Yuvraj Taxi Services</h2>
                         </div>
                         <div>
-                            <p>Hari OM Tour & Travels is a passionate travel agency in Paschim Vihar, Delhi offering professional tour and travel services across India. With 16 years of experience, a dedicated team, and a wide network of partners, we craft personalized travel experiences that fit your budget and preferences. From itinerary planning to complete tour guide, we take care of every detail so you can travel with peace of mind.</p>
-
-                            <p>Looking for reliable and affordable tour and travel services in Delhi ? You're in the right place! We specialize in customized holiday packages, Airport & Railway pick/drops, local tour guide, outstation tours, corporate and business traveling solutions. </p>
+                            <p>Explore North Goa with the best taxi in Candolim, reliable taxi in Baga, and affordable Calangute taxi service all at your fingertips. Whether you need a budget-friendly hatchback, a comfortable sedan for your family, a spacious SUV for groups, a luxury car for a premium experience, or a tempo traveller for large parties, we have the perfect cab option for you. Our professional drivers, clean vehicles, and 24/7 availability ensure a hassle-free and safe journey.
+                            </p>
+                            <p> We specialize in customized holiday packages, Airport & Railway pick/drops, local tour guide, outstation tours, corporate and business traveling solutions. </p>
                         </div>
                         <div class="banner-btn pt-4">
                             <a href="about.php" class="bd-primary-btn btn-style has-arrow is-bg">
@@ -206,12 +169,12 @@
                             </div>
                             <div class="tour-content">
 
-                                <h5 class="tour-title fw-5 underline mb-5"><a href=""> Local Travel Service in Delhi</a></h5>
-                                <p class="tour-price">Get comfortable and affordable city rides and local Delhi Tour at reasonable prices and personal guide in Delhi.</p>
+                                <h5 class="tour-title fw-5 underline mb-5"><a href=""> Online Taxi Booking</a></h5>
+                                <p class="tour-price">Book Goa taxis online anytime for airport transfers, sightseeing tours, or outstation trips—fast and convenient.</p>
 
                                 <div class="tour-meta d-flex align-items-center justify-content-between">
                                     <div class="tour-btn">
-                                        <a href="https://wa.me/7428205294" target="_blank">
+                                        <a href="https://wa.me/7420943161" target="_blank">
                                             <button class="bd-text-btn style-two" type="button">Chat Now
                                                 <span class="icon__box">
                                                     <i class="fa-regular fa-arrow-right-long icon__first"></i>
@@ -259,12 +222,12 @@
                             </div>
                             <div class="tour-content">
 
-                                <h5 class="tour-title fw-5 underline mb-5"><a href=""> Outstation Travel Car Service</a></h5>
-                                <p class="tour-price">Plan weekend getaways or business visits to nearby cities like Agra, Rajasthan, Bihar, Chandigarh, Dehradun, and more.</p>
+                                <h5 class="tour-title fw-5 underline mb-5"><a href=""> Airport Pickup & Drops</a></h5>
+                                <p class="tour-price">Reliable airport transfers from Dabolim or Mopa with on-time service, clean cabs, and professional drivers.</p>
 
                                 <div class="tour-meta d-flex align-items-center justify-content-between">
                                     <div class="tour-btn">
-                                        <a href="https://wa.me/7428205294" target="_blank">
+                                        <a href="https://wa.me/7420943161" target="_blank">
                                             <button class="bd-text-btn style-two" type="button">Chat Now
                                                 <span class="icon__box">
                                                     <i class="fa-regular fa-arrow-right-long icon__first"></i>
@@ -312,12 +275,12 @@
                             </div>
                             <div class="tour-content">
 
-                                <h5 class="tour-title fw-5 underline mb-5"><a href=""> Airport Pick & Drop (IGI Airport)</a></h5>
-                                <p class="tour-price">We provide timely airport taxi services for pick-up and drop at Indira Gandhi International Airport (T1, T2, T3 terminals).</p>
+                                <h5 class="tour-title fw-5 underline mb-5"><a href=""> Railway Pickup & Drops</a></h5>
+                                <p class="tour-price">Prompt railway station pickups and drops across Goa with safe rides, friendly drivers, and affordable fares.</p>
 
                                 <div class="tour-meta d-flex align-items-center justify-content-between">
                                     <div class="tour-btn">
-                                        <a href="https://wa.me/7428205294" target="_blank">
+                                        <a href="https://wa.me/7420943161" target="_blank">
                                             <button class="bd-text-btn style-two" type="button">Chat Now
                                                 <span class="icon__box">
                                                     <i class="fa-regular fa-arrow-right-long icon__first"></i>
@@ -365,12 +328,12 @@
                             </div>
                             <div class="tour-content">
 
-                                <h5 class="tour-title fw-5 underline mb-5"><a href="">Railway Station Pick & Drop</a></h5>
-                                <p class="tour-price">Convenient railway transfer service to and from major stations like New Delhi, Nizamuddin, Anand Vihar, and Sarai Rohilla.</p>
+                                <h5 class="tour-title fw-5 underline mb-5"><a href="">North Goa Sightseeing</a></h5>
+                                <p class="tour-price">Discover Baga, Calangute, Aguada Fort, and more with our flexible North Goa sightseeing taxi packages.</p>
 
                                 <div class="tour-meta d-flex align-items-center justify-content-between">
                                     <div class="tour-btn">
-                                        <a href="https://wa.me/7428205294" target="_blank">
+                                        <a href="https://wa.me/7420943161" target="_blank">
                                             <button class="bd-text-btn style-two" type="button">Chat Now
                                                 <span class="icon__box">
                                                     <i class="fa-regular fa-arrow-right-long icon__first"></i>
@@ -418,12 +381,12 @@
                             </div>
                             <div class="tour-content">
 
-                                <h5 class="tour-title fw-5 underline mb-5"><a href="">Corporate Outstation Packages</a></h5>
-                                <p class="tour-price">Specially curated long-distance car rental plans for corporate teams, client visits, and business tours with billing support. </p>
+                                <h5 class="tour-title fw-5 underline mb-5"><a href="">South Goa Sightseeing</a></h5>
+                                <p class="tour-price">Explore Palolem, Colva, historic churches, and hidden gems comfortably with our South Goa sightseeing cabs.</p>
 
                                 <div class="tour-meta d-flex align-items-center justify-content-between">
                                     <div class="tour-btn">
-                                        <a href="https://wa.me/7428205294" target="_blank">
+                                        <a href="https://wa.me/7420943161" target="_blank">
                                             <button class="bd-text-btn style-two" type="button">Chat Now
                                                 <span class="icon__box">
                                                     <i class="fa-regular fa-arrow-right-long icon__first"></i>
@@ -471,12 +434,12 @@
                             </div>
                             <div class="tour-content">
 
-                                <h5 class="tour-title fw-5 underline mb-5"><a href="business.php">Business Travel Outstation Trip </a></h5>
-                                <p class="tour-price">Reliable outstation cabs for executives, trade visits, meetings, and factory visits outside Delhi.</p>
+                                <h5 class="tour-title fw-5 underline mb-5"><a href="business.php">Outstation Trips </a></h5>
+                                <p class="tour-price">Travel beyond Goa to Gokarna, Malvan, Kolhapur, and more in spacious, well-maintained outstation taxis.</p>
 
                                 <div class="tour-meta d-flex align-items-center justify-content-between">
                                     <div class="tour-btn">
-                                        <a href="https://wa.me/7428205294" target="_blank">
+                                        <a href="https://wa.me/7420943161" target="_blank">
                                             <button class="bd-text-btn style-two" type="button">Chat Now
                                                 <span class="icon__box">
                                                     <i class="fa-regular fa-arrow-right-long icon__first"></i>
@@ -938,10 +901,7 @@
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 15 + 1</li>
-                                        <li>Customized packages available</li>
-                                        <li>Reasonable packages available</li>
-                                        <li><b>More Deals just for you</b></li>
-                                        <li>Toll & Parking fee, State tax, extra as actual</li>
+                                        <li>Customized and reasonable packages available just for you</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -963,10 +923,7 @@
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 12+1, 16+1 , 20+1</li>
-                                        <li>Customized packages available</li>
-                                        <li>Reasonable packages available</li>
-                                        <li><b>More Deals just for you</b></li>
-                                        <li>Toll & Parking fee, State tax, extra as actual</li>
+                                        <li>Customized and reasonable packages available just for you</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -1079,7 +1036,7 @@
                     <div class="col-xl-8 col-md-8">
                         <div class="section-title-wrapper">
                             <span class="section-subtitle mb-10">FAQs</span>
-                            <h2 class="section-title">Some basic questions asked by everyone ! </h2>
+                            <h2 class="section-title">Some FAQs about best Taxi Service in GOA ! </h2>
                         </div>
                     </div>
                 </div>
@@ -1089,29 +1046,47 @@
                             <div class="accordion" id="accordionExampleThree">
                                 <div class="accordion-item">
                                     <h6 class="accordion-header" id="headingOne">
-                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                            <span>Q1:</span> What travel services do HariOM offer in Delhi?</button>
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                            <span>Q1:</span> Why should I choose your Candolim taxi service over others in Goa?</button>
                                     </h6>
-                                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExampleThree">
-                                        <div class="accordion-body">We offer local car rentals, outstation taxi service, airport pick & drop, railway station transfers, and customized corporate & business travel packages.</div>
+                                    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExampleThree">
+                                        <div class="accordion-body">Our Candolim taxi service combines local expertise with a customer-first approach. Unlike many, we ensure punctual pickups, well-maintained vehicles, and friendly, knowledgeable drivers who make your journey comfortable and safe. We pride ourselves on being a preferred Goa taxi service Candolim because of our reliability and transparent pricing — no hidden charges, just honest service.</div>
                                     </div>
                                 </div>
                                 <div class="accordion-item">
                                     <h6 class="accordion-header" id="headingTwo">
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                            <span>Q2:</span> How can I book a cab with HariOM?</button>
+                                            <span>Q2:</span> Can I trust taxi services in Calangute Goa for safe sightseeing?</button>
                                     </h6>
                                     <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExampleThree">
-                                        <div class="accordion-body">You can easily book through our website, call us directly, or WhatsApp for instant confirmation and support.</div>
+                                        <div class="accordion-body">Absolutely. Our taxi in Calangute Goa is focused on safety and comfort. Our drivers are vetted professionals familiar with popular tourist spots and less-explored gems, providing you a smooth experience while touring with our trusted taxi service Calangute. We also adhere to COVID-19 safety protocols to protect your health.</div>
                                     </div>
                                 </div>
                                 <div class="accordion-item">
                                     <h6 class="accordion-header" id="headingThree">
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                            <span>Q3:</span> Do hariOM provide one-way outstation cabs?</button>
+                                            <span>Q3:</span> Why should I choose your Candolim taxi service over others in Goa?</button>
                                     </h6>
                                     <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExampleThree">
-                                        <div class="accordion-body">Yes, we provide both one-way and round-trip car rental options for all major outstation destinations from Delhi NCR.</div>
+                                        <div class="accordion-body">Our Candolim taxi service combines local expertise with a customer-first approach. Unlike many, we ensure punctual pickups, well-maintained vehicles, and friendly, knowledgeable drivers who make your journey comfortable and safe. We pride ourselves on being a preferred Goa taxi service Candolim because of our reliability and transparent pricing — no hidden charges, just honest service.</div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h6 class="accordion-header" id="headingFour">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                            <span>Q4:</span> How customizable are your Goa sightseeing taxi services packages?</button>
+                                    </h6>
+                                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExampleThree">
+                                        <div class="accordion-body">Very customizable! Our Goa sightseeing taxi options allow you to design your own itinerary or choose from popular packages. Whether you want to visit beaches, forts, spice plantations, or night markets, we tailor your trip to fit your schedule, group size, and interests — ensuring a personalized experience.</div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h6 class="accordion-header" id="headingFive">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                            <span>Q5:</span> How can I book a taxi service in Goa with confidence and easy?</button>
+                                    </h6>
+                                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExampleThree">
+                                        <div class="accordion-body">Booking with us is secure and straightforward. You can reserve your taxi service in Goa through our website, by phone, or WhatsApp. We confirm every booking personally and provide real-time updates so you never miss your ride. Many travelers trust us for smooth, hassle-free transactions.</div>
                                     </div>
                                 </div>
                             </div>
@@ -1121,30 +1096,48 @@
                         <div class="accordion-wrapper faq-style-3">
                             <div class="accordion" id="accordionExampleThree">
                                 <div class="accordion-item">
-                                    <h6 class="accordion-header" id="headingFour">
-                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                            <span>Q4:</span> Are HariOM drivers verified and professional?</button>
-                                    </h6>
-                                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExampleThree">
-                                        <div class="accordion-body">Absolutely. All our drivers are verified, experienced, and trained to provide safe, comfortable, and punctual travel services.</div>
-                                    </div>
-                                </div>
-                                <div class="accordion-item">
-                                    <h6 class="accordion-header" id="headingFive">
-                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
-                                            <span>Q5:</span> Do you offer airport and railway pick & drop?</button>
-                                    </h6>
-                                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExampleThree">
-                                        <div class="accordion-body">Yes, we provide reliable pick and drop services for IGI Airport (T1, T2, T3) and all major Delhi railway stations.</div>
-                                    </div>
-                                </div>
-                                <div class="accordion-item">
                                     <h6 class="accordion-header" id="headingSix">
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-                                            <span>Q6:</span> Can I get customized travel packages with HariOM?</button>
+                                            <span>Q6:</span> Are your taxi drivers knowledgeable about hidden spots and local culture?</button>
                                     </h6>
                                     <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#accordionExampleThree">
-                                        <div class="accordion-body">Yes, we design 100% customized travel packages based on your schedule, destination, and requirements for both personal and corporate travel.</div>
+                                        <div class="accordion-body">Yes, our drivers go beyond just driving. They’re your local guides who can suggest authentic experiences and off-the-beaten-path attractions in North Goa. This insider knowledge makes your trip richer and more memorable, setting our taxi in north Goa apart from typical taxi services.</div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h6 class="accordion-header" id="headingSeven">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                                            <span>Q7:</span> What types of vehicles do you offer in your North Goa cab service?</button>
+                                    </h6>
+                                    <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven" data-bs-parent="#accordionExampleThree">
+                                        <div class="accordion-body">We offer a diverse fleet to suit all needs—from compact hatchbacks perfect for solo travelers to spacious SUVs and tempo travellers ideal for families and groups. Whether you want an economical ride or a luxurious experience, our cab service in Goa has the perfect vehicle for you.</div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h6 class="accordion-header" id="headingEight">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                                            <span>Q8:</span> Can I book a taxi in North Goa for multiple days or outstation trips?</button>
+                                    </h6>
+                                    <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight" data-bs-parent="#accordionExampleThree">
+                                        <div class="accordion-body">Yes, we offer flexible rental options, including hourly, daily, and multi-day bookings. Our best outstation taxi in Goa services are perfect for exploring neighboring cities or extended sightseeing tours. Contact us to customize your trip duration and route.</div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h6 class="accordion-header" id="headingNine">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
+                                            <span>Q9:</span> Are your taxis sanitized and safe in the current health environment?</button>
+                                    </h6>
+                                    <div id="collapseNine" class="accordion-collapse collapse" aria-labelledby="headingNine" data-bs-parent="#accordionExampleThree">
+                                        <div class="accordion-body">Your safety is our priority. All vehicles of Premium Cab Service Goa undergo thorough sanitization before and after every ride. Drivers follow strict hygiene protocols, including mask-wearing and regular hand sanitizing, to provide a safe travel environment amid ongoing health concerns.</div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h6 class="accordion-header" id="headingTen">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
+                                            <span>Q10:</span> How quickly can I get a taxi in North Goa if I book last minute?</button>
+                                    </h6>
+                                    <div id="collapseTen" class="accordion-collapse collapse" aria-labelledby="headingTen" data-bs-parent="#accordionExampleThree">
+                                        <div class="accordion-body">We strive to provide prompt service, even for last-minute bookings. Our extensive network of drivers across North Goa allows us to dispatch a taxi to you quickly. However, during peak tourist seasons or late hours, it’s best to book in advance for guaranteed availability.</div>
                                     </div>
                                 </div>
                             </div>
@@ -1193,7 +1186,7 @@
                 <div class="counter-wrapper counter-style-two counter-top">
                     <div class="counter-item">
                         <div class="counter-content">
-                            <h2><span data-purecounter-duration="1" data-purecounter-end="900"
+                            <h2><span data-purecounter-duration="1" data-purecounter-end="150"
                                     class="purecounter">0</span>+
                             </h2>
                             <p>Total Destination</p>
@@ -1201,7 +1194,7 @@
                     </div>
                     <div class="counter-item">
                         <div class="counter-content">
-                            <h2><span data-purecounter-duration="1" data-purecounter-end="7"
+                            <h2><span data-purecounter-duration="1" data-purecounter-end="10"
                                     class="purecounter"></span>+
                             </h2>
                             <p>Personal Fleets</p>
@@ -1209,7 +1202,7 @@
                     </div>
                     <div class="counter-item">
                         <div class="counter-content">
-                            <h2><span data-purecounter-duration="1" data-purecounter-end="350"
+                            <h2><span data-purecounter-duration="1" data-purecounter-end="8700"
                                     class="purecounter">0</span>k
                             </h2>
                             <p>Kilometers Run</p>
@@ -1217,7 +1210,7 @@
                     </div>
                     <div class="counter-item">
                         <div class="counter-content">
-                            <h2><span data-purecounter-duration="1" data-purecounter-end="355"
+                            <h2><span data-purecounter-duration="1" data-purecounter-end="4978"
                                     class="purecounter">0</span>K+
                             </h2>
                             <p>Happy Traveler</p>
@@ -1279,7 +1272,7 @@
                                                 <img src="images/user.png" alt="">
                                             </div>
                                             <div class="avatar-meta">
-                                                <h6 class="avatar-meta-title">MR. KRRISH</h6>
+                                                <h6 class="avatar-meta-title">Raj Kumar</h6>
                                             </div>
                                         </div>
                                         <div class="avatar-rating p-relative">
@@ -1295,7 +1288,7 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <p class="testimonial-desc">Awesome experience ❤️They have well maintained and comfortable cars❤️You should definitely try once for better experience 💯</p>
+                                    <p class="testimonial-desc">Awesome experience They have well maintained and comfortable cars, You should definitely try once for better experience</p>
                                 </div>
                             </div>
                         </div>
@@ -1308,7 +1301,7 @@
                                                 <img src="images/user.png" alt="">
                                             </div>
                                             <div class="avatar-meta">
-                                                <h6 class="avatar-meta-title">Deepali Aggarwal</h6>
+                                                <h6 class="avatar-meta-title">Jai Sharma</h6>
                                             </div>
                                         </div>
                                         <div class="avatar-rating p-relative">

@@ -21,7 +21,7 @@
 
                 <div class="mobile-menu fix mb-25"></div>
                 <div class="offcanvas-about d-none d-lg-block mb-25">
-                    <h5 class="offcanvas-title-meta">About Hari OM Tour & Travels</h5>
+                    <h5 class="offcanvas-title-meta">About Yuvraj Taxi Services</h5>
                     <p>Explore stunning destinations and create immersive travel experiences that inspire wanderlust
                         and captivate your audience from the start.</p>
                 </div>
@@ -34,15 +34,12 @@
                                     <i class="fal fa-map-marker-alt"></i></a>
                             </div>
                             <div class="offcanvas-contact-text">
-                                <a target="_blank" href="#">Block BG-5/65 Paschim Vihar, New Delhi, Delhi, India - 110063</a>
+                                <a target="_blank" href="#">HNO.1611/132 , orda voilo vaddo , Candolim, goa 403515</a>
                             </div>
                         </li>
                         <li class="d-flex align-items-center gap-10">
-                            <div class="offcanvas-contact-icon">
-                                <a href="tel:+917428205294"><i class="far fa-phone"></i></a>
-                            </div>
                             <div class="offcanvas-contact-text">
-                                <a href="tel:+917428205294">+91 7428205294, <br> +91 9818985281</a>
+                                <a href="tel:+917420943161">+91 7420943161,</a>
                             </div>
                         </li>
                         <li class="d-flex align-items-center gap-10">
@@ -51,7 +48,7 @@
                                         class="fal fa-envelope"></i></a>
                             </div>
                             <div class="offcanvas-contact-text">
-                                <a href=""><span class="">HariomTravel@gmail.com</span></a>
+                                <a href=""><span class="">yujvartaxi@gmail.com</span></a>
                             </div>
                         </li>
                     </ul>
@@ -78,11 +75,11 @@
                 <div class="header-top-left d-flex align-items-center">
                     <div class="header-top-left-item">
                         <span><i class="fa-solid fa-location-dot"></i></span>
-                        <a href="#">Block BG-5/65 Paschim Vihar, Delhi, India - 110063</a>
+                        <a href="#">HNO.1611/132 , orda voilo vaddo , Candolim, goa 403515</a>
                     </div>
                     <div class="header-top-left-item">
-                        <span><i class="fa-solid fa-envelope"></i></span>
-                        <a href="mailto:HariomTravel@gmail.com">7428205294, 9818985281</a>
+                        <span><i class="fa-solid fa-phone"></i></span>
+                        <a href="">+91 7420943161</a>
                     </div>
                 </div>
                 <div class="heder-top-right d-none d-md-flex align-items-center gap-3">
@@ -116,30 +113,31 @@
                                             <li><a href="index.php">Home</a></li>
                                             <li><a href="about.php">About Us</a></li>
                                             <li class="menu-item-has-children">
-                                                <a href="local-travel-delhi.php">Our Services</a>
+                                                <a href="">Our Services</a>
                                                 <ul class="submenu last-children">
                                                     <li class="menu-item-has-children">
-                                                        <a href="local-travel-delhi.php">Local Travel Car Service</a>
+                                                        <a href="online-taxi-booking-in-goa.php">Online Taxi Booking</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="outstation-travel-delhi.php">Outstation Travel Car Service</a>
+                                                        <a href="airport-pickup-drop-in-goa.php">Airport Pickup & Drops</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="airport-pick-drop-delhi.php">Airport Pick & Drop</a>
+                                                        <a href="railway-pickup-drop-in-goa.php">Railway Pickup & Drops</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="railway-pick-drop-delhi.php">Railway Pick & Drop</a>
+                                                        <a href="north-goa-sightseeing-in-goa.php">North Goa Sightseeing</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="corporate-travel-delhi.php">Outstation Packages for Corporate</a>
+                                                        <a href="south-goa-sightseeing-in-goa.php">South Goa Sightseeing</a>
                                                     </li>
                                                     <li class="menu-item-has-children">
-                                                        <a href="business-travel-delhi.php">Outstation Packages for Business</a>
+                                                        <a href="outstation-trip-in-goa.php">Outstation Trips</a>
                                                     </li>
                                                 </ul>
                                             </li>
                                             <li><a href="fleet.php">Our Fleets</a></li>
-                                            <li><a href="book.php">Yatra Registration</a></li>
+                                            <li><a href="package.php">Packages</a></li>
+                                            <li><a href="book.php">Book Now</a></li>
                                             <li><a href="contact.php">Contact Us</a></li>
                                         </ul>
                                     </nav>
@@ -157,7 +155,7 @@
                         </div>
                     </div>
                     <div class="d-none d-md-block">
-                        <a href="https://api.whatsapp.com/send?phone=7428205294" target="_blank" class="bd-primary-btn btn-style has-arrow is-bg btn-tertiary is-white">
+                        <a href="https://api.whatsapp.com/send?phone=7420943161" target="_blank" class="bd-primary-btn btn-style has-arrow is-bg btn-tertiary is-white">
                             <span class="bd-primary-btn-arrow arrow-right"><i class="fa-regular fa-arrow-right"></i></span>
                             <span class="bd-primary-btn-text">Call Now</span>
                             <span class="bd-primary-btn-circle"></span>

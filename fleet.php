@@ -243,10 +243,7 @@
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 15 + 1</li>
-                                        <li>Customized packages available</li>
-                                        <li>Reasonable packages available</li>
-                                        <li><b>More Deals just for you</b></li>
-                                        <li>Toll & Parking fee, State tax, extra as actual</li>
+                                        <li>Customized and reasonable packages available just for you</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">
@@ -268,10 +265,7 @@
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 12+1, 16+1 , 20+1</li>
-                                        <li>Customized packages available</li>
-                                        <li>Reasonable packages available</li>
-                                        <li><b>More Deals just for you</b></li>
-                                        <li>Toll & Parking fee, State tax, extra as actual</li>
+                                        <li>Customized and reasonable packages available just for you</li>
                                     </ul>
                                 </div>
                                 <div class="pricing-btn">

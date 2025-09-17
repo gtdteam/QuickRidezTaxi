@@ -58,8 +58,8 @@
                             <div class="contact-icon mb-30"><i class="icon-call-ring"></i></div>
                             <h5 class="contact-title mb-15">Call Us On</h5>
                             <div class="contact-content">
-                                <a href="tel:+415864872899">+91 7428205294</a>
-                                <a href="tel:+415864872997">+91 9818985281</a>
+                                <a href="tel:+917420943161">+91 7420943161</a>
+                                <a href="tel:+917420943161">+91 7420943161</a>
                             </div>
                         </div>
                     </div>
@@ -68,8 +68,8 @@
                             <div class="contact-icon mb-30"><i class="icon-envelope-b"></i></div>
                             <h5 class="contact-title mb-15">Email Us</h5>
                             <div class="contact-content">
-                                <a href=""><span class="__cf_email__">HariomTravel@gmail.com</span></a>
-                                <a href=""><span class="__cf_email__">info@hariOM.com</span></a>
+                                <a href=""><span class="__cf_email__">yuvrajTaxi@gmail.com</span></a>
+                                <a href=""><span class="__cf_email__">info@yuvrajTaxi.com</span></a>
                             </div>
                         </div>
                     </div>
@@ -78,7 +78,7 @@
                             <div class="contact-icon mb-30"><i class="icon-location-fill"></i></div>
                             <h5 class="contact-title mb-15">Our Location</h5>
                             <div class="contact-content">
-                                <a href="#">Block BG-5/65 Paschim Vihar, New Delhi, Delhi, India - 110063</a> 
+                                <a href="#">HNO.1611/132 , orda voilo vaddo , Candolim, goa 403515</a>
                             </div>
                         </div>
                     </div>
@@ -135,13 +135,12 @@
                                         <div class="input-box-select">
                                             <select name="service" id="service">
                                                 <option value="">Services</option>
-                                                <option value="Local Travel">Local Travel</option>
-                                                <option value="Outstation Travel">Outstation Travel</option>
-                                                <option value="Airport Pick & Drop">Airport Pick & Drop</option>
-                                                <option value="Railway Pick & Drop">Railway Pick & Drop</option>
-                                                <option value="Outstation Package">Outstation Package</option>
-                                                <option value="Corporate Outstation">Corporate Outstation</option>
-                                                <option value="Business Outstation">Business Outstation</option>
+                                                <option value="Online Taxi Booking">Online Taxi Booking</option>
+                                                <option value="Airport Pickup & Drops">Airport Pickup & Drops</option>
+                                                <option value="Railway Pickup & Drops">Railway Pickup & Drops</option>
+                                                <option value="North Goa Sightseeing">North Goa Sightseeing</option>
+                                                <option value="South Goa Sightseeing">South Goa Sightseeing</option>
+                                                <option value="Outstation Trips">Outstation Trips</option>
                                             </select>
                                         </div>
                                     </div>
@@ -168,8 +167,8 @@
                 <div class="row">
                     <div class="col-xxl-12">
                         <div class="google-map">
-                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.871300683822!2d77.1063340753822!3d28.66357197564779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d0373d30248cf%3A0x5fc9c2d748bc68de!2sHari%20Om%20Tour%20and%20Travels!5e0!3m2!1sen!2sin!4v1754915291471!5m2!1sen!2sin" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                        </div> 
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3844.375494215301!2d73.76058867499295!3d15.517988485084464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfc10019613c15%3A0xedbb5f54185bbf75!2sVaddo!5e0!3m2!1sen!2sin!4v1758111830838!5m2!1sen!2sin" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
                     </div>
                 </div>
             </div>

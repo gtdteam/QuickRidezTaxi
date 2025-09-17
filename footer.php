@@ -18,7 +18,7 @@
                             </a>
                         </div>
                         <div class="footer-widget-content">
-                            <p>Welcome to HariOM Tour & Travels, dedicated to offering reliable and personalized travel solutions to unforgettable adventures and immersive travel                              experiences. Explore with us and let your journey begin!</p>
+                            <p>Yuvraj Taxi Service offer reliable transport for airport transfers, sightseeing, and city rides. With budget to luxury options, fixed-rate packages, and 24/7 service, travel is easy, safe, and convenient.</p>
                             <div class="d-flex flex-wrap align-items-center gap--5">
                                 <span class="b6">Follow Us:</span>
                                 <div class="theme-social">
@@ -38,8 +38,8 @@
                                 <li class="underline"><a href="about.php">About Us</a></li>
                                 <li class="underline"><a href="local-travel-delhi.php">Our Services</a></li>
                                 <li class="underline"><a href="fleet.php">Our Fleets</a></li>
-                                <li class="underline"><a href="book.php">Yatra Registration</a></li>
-                                <li class="underline"><a href="contact.php">Contact Us</a></li>
+                                <li class="underline"><a href="package.php">Our Packages</a></li>
+                                <li class="underline"><a href="book.php">Book Now</a></li>
                             </ul>
                         </div>
                     </div>
@@ -49,12 +49,12 @@
                         <h5 class="footer-widget-title">Our Services</h5>
                         <div class="footer-widget-links">
                             <ul>
-                                <li class="underline"><a href="local-travel-delhi.php">Local Travel Car Services</a></li>
-                                <li class="underline"><a href="outstation-travel-delhi.php">Outstation Travel Car Services</a></li>
-                                <li class="underline"><a href="airport-pick-drop-delhi.php">Airport Pick & Drop</a></li>
-                                <li class="underline"><a href="railway-pick-drop-delhi.php">Railyway pIck & Drop</a></li>
-                                <li class="underline"><a href="corporate-travel-delhi.php">Outstation Packages for Corporate </a></li>
-                                <li class="underline"><a href="business-travel-delhi.php">Outstation Packages for Business </a></li>
+                                <li class="underline"><a href="online-taxi-booking-in-goa.php">Online Taxi Booking</a></li>
+                                <li class="underline"><a href="airport-pickup-drop-in-goa.php">Airport Pickup & Drops</a></li>
+                                <li class="underline"><a href="railway-pickup-drop-in-goa.php">Railway Pickup & Drops</a></li>
+                                <li class="underline"><a href="north-goa-sightseeing-in-goa.php">North Goa Sightseeing</a></li>
+                                <li class="underline"><a href="south-goa-sightseeing-in-goa.php">South Goa Sightseeing</a></li>
+                                <li class="underline"><a href="outstation-trip-in-goa.php">Outstation Trips</a></li>
                             </ul>
                         </div>
                     </div>
@@ -64,9 +64,9 @@
                         <h5 class="footer-widget-title">Get in Touch</h5>
                         <div class="footer-widget-links">
                             <ul>
-                                <li class="underline"><a href=""><i class="icon-call"></i> +91 7428205294</a></li>
-                                <li class="underline"><a href=""><i class="icon-envelope"></i> HariomTravel@gmail.com</a></li>
-                                <li class="underline"><a href=""><i class="icon-location-fill"></i> Block BG-5/65 Paschim Vihar, New Delhi, Delhi, India - 110063</a></li>
+                                <li class="underline"><a href=""><i class="icon-call"></i> +91 7420943161</a></li>
+                                <li class="underline"><a href=""><i class="icon-envelope"></i> yuvrajTaxi@gmail.com</a></li>
+                                <li class="underline"><a href=""><i class="icon-location-fill"></i> HNO.1611/132 , orda voilo vaddo , Candolim, goa 403515</a></li>
                             </ul>
                         </div>
                     </div>
@@ -79,15 +79,15 @@
             <div class="row gy-24 align-items-center justify-content-between align-content-end">
                 <div class="col-xl-6 col-lg-6 col-md-6 col-12">
                     <div class="footer-copyright underline">
-                        <p>Copyright@ 2025 <a href="https://themeforest.net/user/bdevs" target="_blank">Hari OM Tour & Travels.</a>
-                        All Right Reserved</p>
+                        <p>Copyright@ 2025 <a href="" target="_blank">Yuvraj Taxi Services</a>
+                            All Right Reserved</p>
                     </div>
                 </div>
-                <div class="col-xl-4 col-lg-5 col-md-6 col-12">
+                <!-- <div class="col-xl-4 col-lg-5 col-md-6 col-12">
                     <div class="footer-card">
                         <p>Designed and Developed by <a class="text-danger" href="https://digitalindiapath.com">Digital India Path</a></p>
                     </div>
-                </div>
+                </div> -->
             </div>
         </div>
     </div>
