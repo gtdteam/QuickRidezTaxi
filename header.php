@@ -136,7 +136,7 @@
                                                 </ul>
                                             </li>
                                             <li><a href="fleet.php">Our Fleets</a></li>
-                                            <li><a href="package.php">Packages</a></li>
+                                            <!-- <li><a href="package.php">Packages</a></li> -->
                                             <li><a href="book.php">Book Now</a></li>
                                             <li><a href="contact.php">Contact Us</a></li>
                                         </ul>

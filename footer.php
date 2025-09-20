@@ -38,7 +38,7 @@
                                 <li class="underline"><a href="about.php">About Us</a></li>
                                 <li class="underline"><a href="local-travel-delhi.php">Our Services</a></li>
                                 <li class="underline"><a href="fleet.php">Our Fleets</a></li>
-                                <li class="underline"><a href="package.php">Our Packages</a></li>
+                                <!-- <li class="underline"><a href="package.php">Our Packages</a></li> -->
                                 <li class="underline"><a href="book.php">Book Now</a></li>
                             </ul>
                         </div>
