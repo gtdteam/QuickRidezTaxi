@@ -53,8 +53,7 @@
 
         <section class="bd-activities-area section-space flash-white p-relative">
             <div class="container">
-
-      <div class="row gy-24">
+                <div class="row gy-24">
 
                     <div class="col-xl-4 col-lg-4 col-md-12">
                         <div class="pricing-wrapper pricing-style">
@@ -68,9 +67,9 @@
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>8 Hrs / 80 Kms: ₹2500</li>
+                                        <li>Extra km - ₹25/km above 80kms</li>
+                                        <li>Extra hrs - ₹200/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -96,7 +95,7 @@
                                 <h5 class="pb-4 text-center">Ertiga</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>Seating Capacity - 6 +1</li>
                                         <li>8 Hrs / 80 Kms: ₹3200</li>
                                         <li>Extra km - ₹30/km above 80kms</li>
                                         <li>Extra hrs - ₹300/hr above 8hrs</li>
@@ -125,8 +124,8 @@
                                 <h5 class="pb-4 text-center">Innova</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Seating Capacity - 6 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3500</li>
                                         <li>Extra km - ₹30/km above 80kms</li>
                                         <li>Extra hrs - ₹300/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
@@ -154,8 +153,8 @@
                                 <h5 class="pb-4 text-center">Innova Crysta</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Seating Capacity - 7 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3500</li>
                                         <li>Extra km - ₹30/km above 80kms</li>
                                         <li>Extra hrs - ₹300/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
@@ -183,10 +182,10 @@
                                 <h5 class="pb-4 text-center">Innova Hycross</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 8 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹4500</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹350/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -212,10 +211,10 @@
                                 <h5 class="pb-4 text-center">Winger 15 seater</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 15 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹6000</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹500/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -241,10 +240,10 @@
                                 <h5 class="pb-4 text-center">Tempo traveler 15+1</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 15 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹4800</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹500/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -270,10 +269,10 @@
                                 <h5 class="pb-4 text-center">Tempo traveler 20+1</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 20 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹5500</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹500/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -299,10 +298,10 @@
                                 <h5 class="pb-4 text-center">Tempo traveler 25+1</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 25 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹6000</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹500/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>

@@ -98,3 +98,44 @@
         <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
     </svg>
 </div>
+
+<a href="tel:917420943161" class="my-call" target="_blank">
+    <i class="fas fa-phone fs-4 my-float"></i>
+</a>
+
+<a href="https://api.whatsapp.com/send?phone=7420943161
+" class="float" target="_blank">
+    <i class="fab fa-whatsapp pt-3 my-float"></i>
+</a>
+
+<style>
+    .my-call {
+        position: fixed;
+        width: 50px;
+        height: 50px;
+        bottom: 80px;
+        left: 20px;
+        background-color: rgb(37, 150, 211);
+        color: #FFF;
+        border-radius: 50px;
+        text-align: center;
+        font-size: 30px;
+        box-shadow: 2px 2px 3px #999;
+        z-index: 100;
+    }
+
+    .float {
+        position: fixed;
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        left: 20px;
+        background-color: #25d366;
+        color: #FFF;
+        border-radius: 50px;
+        text-align: center;
+        font-size: 30px;
+        box-shadow: 2px 2px 3px #999;
+        z-index: 100;
+    }
+</style>

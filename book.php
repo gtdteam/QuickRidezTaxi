@@ -53,7 +53,7 @@
         <section class="bd-tour-area section-space">
             <div class="container">
                 <div class="row gy-24 align-items-center justify-content-center section-title-space">
-                    <div class="col-xl-10 col-md-8">
+                    <!-- <div class="col-xl-10 col-md-8">
                         <div class="section-title-wrapper text-center">
                             <span class="section-subtitle mb-10">Yatra Registration Form</span>
                             <h2 class="section-title">Know about upcoming Yatra</h2>
@@ -70,7 +70,7 @@
                             <h6><i>Let us take care of the formalities while you focus on your devotion. <br>
                                     📞 Reach out to us to get registered without stress!</i></h6>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
                 <div class="row justify-content-center pt-20">
                     <div class="col-lg-12 col-md-10">

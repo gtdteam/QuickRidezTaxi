@@ -56,8 +56,8 @@
                 <div class="row gy-24 justify-content-between">
                     <div class="col-xl-6 col-lg-7 col-md-12">
                         <div class="about-thumb-wrapper about-style-three">
-                            <div class="about-thumb-seven wow img-custom-anim-left" style="visibility: visible; animation-name: img-anim-left;"><img src="images/about-1.png" alt="image"></div>
-                            <div class="about-thumb-eight wow img-custom-anim-right" style="visibility: visible; animation-name: img-anim-right;"><img src="images/about-1.png" alt="image"></div>
+                            <div class="about-thumb-seven wow img-custom-anim-left" style="visibility: visible; animation-name: img-anim-left;"><img src="images/about-inner-1.png" alt="image"></div>
+                            <div class="about-thumb-eight wow img-custom-anim-right" style="visibility: visible; animation-name: img-anim-right;"><img src="images/about-inner-2.png" alt="image"></div>
                         </div>
                     </div>
                     <div class="col-xl-6 col-lg-5 col-md-12">
@@ -110,7 +110,7 @@
             </div>
         </section>
 
-        <!-- <section class="bd-travel-area theme-bg-secondary section-space p-relative">
+        <section class="bd-travel-area theme-bg-secondary section-space p-relative">
             <div class="container">
                 <div class="row gy-24 align-items-center justify-content-between">
                     <div class="col-xl-6 col-lg-6">
@@ -139,7 +139,7 @@
                                 <div class="travel-wrapper">
                                     <div class="travel-item">
                                         <div class="travel-icon"><span><i class="icon-mountain"></i></span></div>
-                                        <h5 class="travel-title white-text underline-two"><a href="">Religious
+                                        <h5 class="travel-title white-text underline-two"><a href="">Outstation
                                                 Tours</a></h5>
                                     </div>
                                 </div>
@@ -176,9 +176,9 @@
                     </div>
                 </div>
             </div>
-        </section> -->
+        </section>
 
-        <!-- <div class="bd-instagram-area pt-100">
+        <div class="bd-instagram-area pt-100">
             <div class="swiper instagram-slide-activation">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
@@ -223,7 +223,7 @@
                     </div>
                     <div class="swiper-slide">
                         <div class="instagram-image">
-                            <img src="images/insta-6.png" alt="image">
+                            <img src="images/insta-1.png" alt="image">
                             <div class="instagram-icon">
                                 <a href="https://www.instagram.com/" target="_blank"><i class="icon-instagram"></i></a>
                             </div>
@@ -231,7 +231,7 @@
                     </div>
                     <div class="swiper-slide">
                         <div class="instagram-image">
-                            <img src="images/insta-7.png" alt="image">
+                            <img src="images/insta-2.png" alt="image">
                             <div class="instagram-icon">
                                 <a href="https://www.instagram.com/" target="_blank"><i class="icon-instagram"></i></a>
                             </div>
@@ -239,7 +239,7 @@
                     </div>
                 </div>
             </div>
-        </div> -->
+        </div>
 
         <section class="bd-testimonial-area testimonial-space section-space-top flash-white p-relative">
             <div class="container">

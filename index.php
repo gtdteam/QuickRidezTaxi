@@ -465,7 +465,7 @@
             </div>
         </section>
 
-        <!-- <section class="bd-destination-area section-space p-relative half-bg">
+        <section class="bd-destination-area section-space p-relative half-bg">
             <div class="container">
                 <div class="row gy-24 align-items-center justify-content-between section-title-space">
                     <div class="col-xl-6 col-md-7">
@@ -482,45 +482,13 @@
                             <div class="activity-wrapper activity-style-three">
                                 <div class="activity-thumb image-overly">
                                     <a href="">
-                                        <img src="images/trend-8.png" alt="image">
-                                    </a>
-                                </div>
-                                <div class="activity-content-wrap text-center">
-                                    <div class="activity-content">
-                                        <h6 class="underline">
-                                            <a href="">Vaishno Devi</a>
-                                        </h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="activity-wrapper activity-style-three">
-                                <div class="activity-thumb image-overly">
-                                    <a href="">
-                                        <img src="images/trend-9.png" alt="image">
-                                    </a>
-                                </div>
-                                <div class="activity-content-wrap text-center">
-                                    <div class="activity-content">
-                                        <h6 class="underline">
-                                            <a href="">Badrinath</a>
-                                        </h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="activity-wrapper activity-style-three">
-                                <div class="activity-thumb image-overly">
-                                    <a href="">
                                         <img src="images/trend-1.png" alt="image">
                                     </a>
                                 </div>
                                 <div class="activity-content-wrap text-center">
                                     <div class="activity-content">
                                         <h6 class="underline">
-                                            <a href="">Amber Fort</a>
+                                            <a href="">Baga Beach</a>
                                         </h6>
                                     </div>
                                 </div>
@@ -537,7 +505,7 @@
                                 <div class="activity-content-wrap text-center">
                                     <div class="activity-content">
                                         <h6 class="underline">
-                                            <a href="">Golden Temple</a>
+                                            <a href="">Calangute Beach</a>
                                         </h6>
                                     </div>
                                 </div>
@@ -554,7 +522,7 @@
                                 <div class="activity-content-wrap text-center">
                                     <div class="activity-content">
                                         <h6 class="underline">
-                                            <a href="">Dehradun</a>
+                                            <a href="">Palolem Beach</a>
                                         </h6>
                                     </div>
                                 </div>
@@ -571,7 +539,7 @@
                                 <div class="activity-content-wrap text-center">
                                     <div class="activity-content">
                                         <h6 class="underline">
-                                            <a href="">Taj Mahal</a>
+                                            <a href="">Anjuna Beach</a>
                                         </h6>
                                     </div>
                                 </div>
@@ -588,7 +556,7 @@
                                 <div class="activity-content-wrap text-center">
                                     <div class="activity-content">
                                         <h6 class="underline">
-                                            <a href="">Varanasi</a>
+                                            <a href="">Dudhsagar Falls</a>
                                         </h6>
                                     </div>
                                 </div>
@@ -605,7 +573,7 @@
                                 <div class="activity-content-wrap text-center">
                                     <div class="activity-content">
                                         <h6 class="underline">
-                                            <a href="">Mussoorie</a>
+                                            <a href="">Fort Aguada</a>
                                         </h6>
                                     </div>
                                 </div>
@@ -622,7 +590,40 @@
                                 <div class="activity-content-wrap text-center">
                                     <div class="activity-content">
                                         <h6 class="underline">
-                                            <a href="">Hawa Mahal</a>
+                                            <a href="">Sindhudurg Fort</a>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="activity-wrapper activity-style-three">
+                                <div class="activity-thumb image-overly">
+                                    <a href="">
+                                        <img src="images/trend-8.png" alt="image">
+                                    </a>
+                                </div>
+                                <div class="activity-content-wrap text-center">
+                                    <div class="activity-content">
+                                        <h6 class="underline">
+                                            <a href="">Gateway of India</a>
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="activity-wrapper activity-style-three">
+                                <div class="activity-thumb image-overly">
+                                    <a href="">
+                                        <img src="images/trend-9.png" alt="image">
+                                    </a>
+                                </div>
+                                <div class="activity-content-wrap text-center">
+                                    <div class="activity-content">
+                                        <h6 class="underline">
+                                            <a href="">Aga Khan Palace</a>
                                         </h6>
                                     </div>
                                 </div>
@@ -635,7 +636,7 @@
                     </div>
                 </div>
             </div>
-        </section> -->
+        </section>
 
         <section class="bd-chose-area section-space pt-0">
             <div class="container">
@@ -726,9 +727,9 @@
                                 <div class="pricing-content-list">
                                     <ul>
                                         <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>8 Hrs / 80 Kms: ₹2500</li>
+                                        <li>Extra km - ₹25/km above 80kms</li>
+                                        <li>Extra hrs - ₹200/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -754,7 +755,7 @@
                                 <h5 class="pb-4 text-center">Ertiga</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>Seating Capacity - 6 +1</li>
                                         <li>8 Hrs / 80 Kms: ₹3200</li>
                                         <li>Extra km - ₹30/km above 80kms</li>
                                         <li>Extra hrs - ₹300/hr above 8hrs</li>
@@ -783,8 +784,8 @@
                                 <h5 class="pb-4 text-center">Innova</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Seating Capacity - 6 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3500</li>
                                         <li>Extra km - ₹30/km above 80kms</li>
                                         <li>Extra hrs - ₹300/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
@@ -812,8 +813,8 @@
                                 <h5 class="pb-4 text-center">Innova Crysta</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
+                                        <li>Seating Capacity - 7 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹3500</li>
                                         <li>Extra km - ₹30/km above 80kms</li>
                                         <li>Extra hrs - ₹300/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
@@ -841,10 +842,10 @@
                                 <h5 class="pb-4 text-center">Innova Hycross</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 8 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹4500</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹350/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -870,10 +871,10 @@
                                 <h5 class="pb-4 text-center">Winger 15 seater</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 15 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹6000</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹500/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -899,10 +900,10 @@
                                 <h5 class="pb-4 text-center">Tempo traveler 15+1</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 15 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹4800</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹500/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -928,10 +929,10 @@
                                 <h5 class="pb-4 text-center">Tempo traveler 20+1</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 20 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹5500</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹500/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -957,10 +958,10 @@
                                 <h5 class="pb-4 text-center">Tempo traveler 25+1</h5>
                                 <div class="pricing-content-list">
                                     <ul>
-                                        <li>Seating Capacity - 4 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹3200</li>
-                                        <li>Extra km - ₹30/km above 80kms</li>
-                                        <li>Extra hrs - ₹300/hr above 8hrs</li>
+                                        <li>Seating Capacity - 25 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹6000</li>
+                                        <li>Extra km - ₹35/km above 80kms</li>
+                                        <li>Extra hrs - ₹500/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -1194,7 +1195,7 @@
                                     <div class="section-title-wrapper mb-30">
                                         <span class="section-subtitle color-warning mb-15">Get offer now</span>
                                         <h2 class="section-title white-text mb-20">Ultimate Tour & Travel Guide!</h2>
-                                        <p>Some facts about us to know to travel stress free with - HariOM Tour & Travels</p>
+                                        <p>Some facts about us to know to travel stress free with - Yuvraj Taxi Services</p>
                                     </div>
                                     <div class="offer-btn">
                                         <a href=""
@@ -1233,7 +1234,7 @@
                     <div class="counter-item">
                         <div class="counter-content">
                             <h2><span data-purecounter-duration="1" data-purecounter-end="8700"
-                                    class="purecounter">0</span>k
+                                    class="purecounter">0</span>+
                             </h2>
                             <p>Kilometers Run</p>
                         </div>
@@ -1241,7 +1242,7 @@
                     <div class="counter-item">
                         <div class="counter-content">
                             <h2><span data-purecounter-duration="1" data-purecounter-end="4978"
-                                    class="purecounter">0</span>K+
+                                    class="purecounter">0</span>+
                             </h2>
                             <p>Happy Traveler</p>
                         </div>
