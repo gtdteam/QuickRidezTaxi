@@ -4,9 +4,68 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Best Taxi service in Goa - yuvraj Taxi Service</title>
-    <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Best taxi Service in Goa | Airport Pickup & Sightseeing Cabs – Yuvraj Taxi</title>
+    <meta name="description" content="Book reliable taxi service in Goa with Yuvraj Taxi. Affordable airport transfers, sightseeing tours, outstation trips & 24/7 cab booking">
+    <meta name="keywords" content="taxi service in Goa, airport taxi Goa / airport pickup Goa, Candolim taxi service, North Goa sightseeing taxi, South Goa sightseeing taxi, outstation trips from Goa taxi, how much is taxi from Goa airport to Baga, best day trips from Goa by taxi, cheap taxi service Goa, train station drop in Goa taxi, luxury taxi hire Goa, cab near me, cab service near me Goa.">
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://yuvrajtaxiservice.co.in/index.php" />
+
+    <meta property="og:title" content="Yuvraj Taxi Service Goa | Affordable Airport & Sightseeing Cabs" />
+    <meta property="og:description" content="Book Yuvraj Taxi Service in Goa for airport transfers, sightseeing tours, Candolim taxi, and outstation trips at best prices. Reliable & professional cab service." />
+    <meta property="og:image" content="https://yuvrajtaxiservice.co.in/images/fleet.jpg" />
+    <meta property="og:url" content="https://yuvrajtaxiservice.co.in/" />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Yuvraj Taxi Service Goa | Affordable Airport & Sightseeing Cabs" />
+    <meta name="twitter:description" content="Hire affordable taxi service in Goa. Airport pickup, North & South Goa sightseeing, Candolim cabs, and outstation trips with Yuvraj Taxi Service." />
+    <meta name="twitter:image" content="https://yuvrajtaxiservice.co.in/images/fleet.jpg" />
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "TaxiService",
+            "name": "Yuvraj Taxi Service",
+            "url": "https://yuvrajtaxiservice.co.in/",
+            "logo": "https://yuvrajtaxiservice.co.in/images/logo.png",
+            "image": "https://yuvrajtaxiservice.co.in/images/fleet.jpg",
+            "description": "Yuvraj Taxi Service offers reliable taxi service in Goa including airport pickup, sightseeing tours, Candolim cabs, and outstation trips at affordable prices.",
+            "telephone": "+91-7420943161",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Candolim, Goa",
+                "addressLocality": "Candolim",
+                "addressRegion": "Goa",
+                "postalCode": "403515",
+                "addressCountry": "IN"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": "15.5186",
+                "longitude": "73.7620"
+            },
+            "serviceType": [
+                "Airport Taxi in Goa",
+                "North Goa Sightseeing Taxi",
+                "South Goa Sightseeing Taxi",
+                "Outstation Taxi from Goa",
+                "Candolim Taxi Service"
+            ],
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://yuvrajtaxiservice.co.in/"
+            },
+            "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.8",
+                "reviewCount": "120"
+            }
+        }
+    </script>
+
     <link rel="shortcut icon" type="image/x-icon" href="images/favicon.svg">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/animate.min.css">

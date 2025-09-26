@@ -65,8 +65,8 @@
                         <div class="footer-widget-links">
                             <ul>
                                 <li class="underline"><a href=""><i class="icon-call"></i> +91 7420943161</a></li>
-                                <li class="underline"><a href=""><i class="icon-envelope"></i> yuvrajTaxi@gmail.com</a></li>
-                                <li class="underline"><a href=""><i class="icon-location-fill"></i> HNO.1611/132 , orda voilo vaddo , Candolim, goa 403515</a></li>
+                                <li class="underline"><a href=""><i class="icon-envelope"></i> yuvrajgoataxi@gmail.com</a></li>
+                                <li class="underline"><a href=""><i class="icon-location-fill"></i> HNO.1611/82 , orda voilo vaddo , Candolim, goa 403515</a></li>
                             </ul>
                         </div>
                     </div>
@@ -83,11 +83,6 @@
                             All Right Reserved</p>
                     </div>
                 </div>
-                <!-- <div class="col-xl-4 col-lg-5 col-md-6 col-12">
-                    <div class="footer-card">
-                        <p>Designed and Developed by <a class="text-danger" href="https://digitalindiapath.com">Digital India Path</a></p>
-                    </div>
-                </div> -->
             </div>
         </div>
     </div>

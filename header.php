@@ -34,7 +34,7 @@
                                     <i class="fal fa-map-marker-alt"></i></a>
                             </div>
                             <div class="offcanvas-contact-text">
-                                <a target="_blank" href="#">HNO.1611/132 , orda voilo vaddo , Candolim, goa 403515</a>
+                                <a target="_blank" href="#">HNO.1611/82 , orda voilo vaddo , Candolim, goa 403515</a>
                             </div>
                         </li>
                         <li class="d-flex align-items-center gap-10">
@@ -48,7 +48,7 @@
                                         class="fal fa-envelope"></i></a>
                             </div>
                             <div class="offcanvas-contact-text">
-                                <a href=""><span class="">yujvartaxi@gmail.com</span></a>
+                                <a href=""><span class="">yuvrajgoataxi@gmail.com</span></a>
                             </div>
                         </li>
                     </ul>
@@ -75,7 +75,7 @@
                 <div class="header-top-left d-flex align-items-center">
                     <div class="header-top-left-item">
                         <span><i class="fa-solid fa-location-dot"></i></span>
-                        <a href="#">HNO.1611/132 , orda voilo vaddo , Candolim, goa 403515</a>
+                        <a href="#">HNO.1611/82 , orda voilo vaddo , Candolim, goa 403515</a>
                     </div>
                     <div class="header-top-left-item">
                         <span><i class="fa-solid fa-phone"></i></span>
