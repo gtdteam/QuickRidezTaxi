@@ -114,7 +114,7 @@
             <div class="container">
                 <div class="row gy-24">
 
-                                    <div class="col-xl-4 col-lg-4 col-md-12">
+                    <div class="col-xl-4 col-lg-4 col-md-12">
                         <div class="pricing-wrapper pricing-style">
                             <div class="pricing-thumb-wrapper position-relative">
                                 <div class="pricing-thumb">
@@ -368,6 +368,176 @@
                                         <li>Toll & parking fee, state tax - extra</li>
                                     </ul>
                                 </div>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="bd-activities-area section-space flash-white p-relative">
+            <div class="container">
+                <div class="row gy-24 align-items-center justify-content-between section-title-space">
+                    <div class="col-xl-6 col-md-8">
+                        <div class="section-title-wrapper">
+                            <span class="section-subtitle mb-10">Our Rental car options</span>
+                            <h2 class="section-title">We offer wide range of rental cars</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row gy-24">
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-1.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Swift Dzire</h5>
+                                <p>1200/- per day</p>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-2.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">New Baleno</h5>
+                                <p>1400/- per day</p>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-3.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Baleno Outo</h5>
+                                <p>1800/- per day</p>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-4.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Fronx manual</h5>
+                                <p>1800/- per day</p>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-5.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">New ertiga</h5>
+                                <p>2500/- per day</p>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-6.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Thar hard top</h5>
+                                <p>3800/- per day</p>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-7.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Innova crysta</h5>
+                                <p>4000/- per day</p>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-8.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Crysta Outo</h5>
+                                <p>4500/- per day</p>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
+                                    <img src="images/car/rental-9.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Thar Outo</h5>
+                                <p>4500/- per day</p>
                                 <div class="pricing-btn">
                                     <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
                                 </div>

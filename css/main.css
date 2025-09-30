@@ -5755,18 +5755,30 @@ input:checked + .switch:before {
   }
 }
 .header-logo {
-  max-width: 162px;
+  max-width: 190px;
+}
+
+.header-logo img{
+  height:4vw;
 }
 @media (max-width: 575px), only screen and (min-width: 576px) and (max-width: 767px) {
   .header-logo {
-    max-width: 150px;
+    max-width: 170px;
   }
 }
+/* .header-logo img{
+  height:7vw;
+} */
+
 @media (max-width: 575px) {
   .header-logo {
-    max-width: 112px;
+    max-width: 130px;
   }
 }
+
+/* .header-logo img{
+  height:9vw;
+} */
 .header-logo .logo-secondary {
   display: none;
 }
