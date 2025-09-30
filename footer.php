@@ -18,7 +18,7 @@
                             </a>
                         </div>
                         <div class="footer-widget-content">
-                            <p>Yuvraj Taxi Service offer reliable transport for airport transfers, sightseeing, and city rides. With budget to luxury options, fixed-rate packages, and 24/7 service, travel is easy, safe, and convenient.</p>
+                            <p>QuickRIdez Taxi & Rental Service offer reliable transport for airport transfers, sightseeing, and city rides. With budget to luxury options, fixed-rate packages, and 24/7 service, travel is easy, safe, and convenient.</p>
                             <div class="d-flex flex-wrap align-items-center gap--5">
                                 <span class="b6">Follow Us:</span>
                                 <div class="theme-social">
@@ -37,8 +37,7 @@
                                 <li class="underline"><a href="index.php">Home</a></li>
                                 <li class="underline"><a href="about.php">About Us</a></li>
                                 <li class="underline"><a href="local-travel-delhi.php">Our Services</a></li>
-                                <li class="underline"><a href="fleet.php">Our Fleets</a></li>
-                                <!-- <li class="underline"><a href="package.php">Our Packages</a></li> -->
+                                <li class="underline"><a href="fleet.php">Our Fleets</a></li> 
                                 <li class="underline"><a href="book.php">Book Now</a></li>
                             </ul>
                         </div>
@@ -64,9 +63,9 @@
                         <h5 class="footer-widget-title">Get in Touch</h5>
                         <div class="footer-widget-links">
                             <ul>
-                                <li class="underline"><a href=""><i class="icon-call"></i> +91 7420943161</a></li>
-                                <li class="underline"><a href=""><i class="icon-envelope"></i> yuvrajgoataxi@gmail.com</a></li>
-                                <li class="underline"><a href=""><i class="icon-location-fill"></i> HNO.1611/82 , orda voilo vaddo , Candolim, goa 403515</a></li>
+                                <li class="underline"><a href=""><i class="icon-call"></i> +91 9834437434</a></li>
+                                <li class="underline"><a href=""><i class="icon-envelope"></i> QuickRidez@gmail.com</a></li>
+                                <li class="underline"><a href=""><i class="icon-location-fill"></i> H.no 307/6 Sangolda liverament waddow bardez north Goa - 403511</a></li>
                             </ul>
                         </div>
                     </div>
@@ -79,7 +78,7 @@
             <div class="row gy-24 align-items-center justify-content-between align-content-end">
                 <div class="col-xl-6 col-lg-6 col-md-6 col-12">
                     <div class="footer-copyright underline">
-                        <p>Copyright@ 2025 <a href="" target="_blank">Yuvraj Taxi Services</a>
+                        <p>Copyright@ 2025 <a href="" target="_blank">QuickRidez Taxi & Rental Services.</a>
                             All Right Reserved</p>
                     </div>
                 </div>
@@ -94,11 +93,11 @@
     </svg>
 </div>
 
-<a href="tel:917420943161" class="my-call" target="_blank">
+<a href="tel:919834437434" class="my-call" target="_blank">
     <i class="fas fa-phone fs-4 my-float"></i>
 </a>
 
-<a href="https://api.whatsapp.com/send?phone=7420943161
+<a href="https://api.whatsapp.com/send?phone=9834437434
 " class="float" target="_blank">
     <i class="fab fa-whatsapp pt-3 my-float"></i>
 </a>

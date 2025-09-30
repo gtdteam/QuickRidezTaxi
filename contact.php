@@ -6,34 +6,34 @@
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Best taxi Service in Goa | Airport Pickup & Sightseeing Cabs – Yuvraj Taxi</title>
-    <meta name="description" content="Book reliable taxi service in Goa with Yuvraj Taxi. Affordable airport transfers, sightseeing tours, outstation trips & 24/7 cab booking">
+    <title>Best taxi Service in Goa | Airport Pickup & Sightseeing Cabs – QuickRIdez Taxi & Rental</title>
+    <meta name="description" content="Book reliable taxi service in Goa with QuickRIdez Taxi & Rental. Affordable airport transfers, sightseeing tours, outstation trips & 24/7 cab booking">
     <meta name="keywords" content="taxi service in Goa, airport taxi Goa / airport pickup Goa, Candolim taxi service, North Goa sightseeing taxi, South Goa sightseeing taxi, outstation trips from Goa taxi, how much is taxi from Goa airport to Baga, best day trips from Goa by taxi, cheap taxi service Goa, train station drop in Goa taxi, luxury taxi hire Goa, cab near me, cab service near me Goa.">
 
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://yuvrajtaxiservice.co.in/index.php" />
 
-    <meta property="og:title" content="Yuvraj Taxi Service Goa | Affordable Airport & Sightseeing Cabs" />
-    <meta property="og:description" content="Book Yuvraj Taxi Service in Goa for airport transfers, sightseeing tours, Candolim taxi, and outstation trips at best prices. Reliable & professional cab service." />
+    <meta property="og:title" content="QuickRIdez Taxi & Rental Service Goa | Affordable Airport & Sightseeing Cabs" />
+    <meta property="og:description" content="Book QuickRIdez Taxi & Rental Service in Goa for airport transfers, sightseeing tours, Candolim taxi, and outstation trips at best prices. Reliable & professional cab service." />
     <meta property="og:image" content="https://yuvrajtaxiservice.co.in/images/fleet.jpg" />
     <meta property="og:url" content="https://yuvrajtaxiservice.co.in/" />
     <meta property="og:type" content="website" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Yuvraj Taxi Service Goa | Affordable Airport & Sightseeing Cabs" />
-    <meta name="twitter:description" content="Hire affordable taxi service in Goa. Airport pickup, North & South Goa sightseeing, Candolim cabs, and outstation trips with Yuvraj Taxi Service." />
+    <meta name="twitter:title" content="QuickRIdez Taxi & Rental Service Goa | Affordable Airport & Sightseeing Cabs" />
+    <meta name="twitter:description" content="Hire affordable taxi service in Goa. Airport pickup, North & South Goa sightseeing, Candolim cabs, and outstation trips with QuickRIdez Taxi & Rental Service." />
     <meta name="twitter:image" content="https://yuvrajtaxiservice.co.in/images/fleet.jpg" />
 
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "TaxiService",
-            "name": "Yuvraj Taxi Service",
+            "name": "QuickRIdez Taxi & Rental Service",
             "url": "https://yuvrajtaxiservice.co.in/",
             "logo": "https://yuvrajtaxiservice.co.in/images/logo.png",
             "image": "https://yuvrajtaxiservice.co.in/images/fleet.jpg",
-            "description": "Yuvraj Taxi Service offers reliable taxi service in Goa including airport pickup, sightseeing tours, Candolim cabs, and outstation trips at affordable prices.",
-            "telephone": "+91-7420943161",
+            "description": "QuickRIdez Taxi & Rental Service offers reliable taxi service in Goa including airport pickup, sightseeing tours, Candolim cabs, and outstation trips at affordable prices.",
+            "telephone": "+91-9834437434",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Candolim, Goa",
@@ -117,8 +117,8 @@
                             <div class="contact-icon mb-30"><i class="icon-call-ring"></i></div>
                             <h5 class="contact-title mb-15">Call Us On</h5>
                             <div class="contact-content">
-                                <a href="tel:+917420943161">+91 7420943161</a>
-                                <a href="tel:+917420943161">+91 7420943161</a>
+                                <a href="tel:+919834437434">+91 9834437434</a>
+                                <a href="tel:+919834437434">+91 9834437434</a>
                             </div>
                         </div>
                     </div>
@@ -127,8 +127,8 @@
                             <div class="contact-icon mb-30"><i class="icon-envelope-b"></i></div>
                             <h5 class="contact-title mb-15">Email Us</h5>
                             <div class="contact-content">
-                                <a href=""><span class="__cf_email__">yuvrajgoataxi@gmail.com</span></a>
-                                <a href=""><span class="__cf_email__">yp9379516@gmail.com</span></a>
+                                <a href=""><span class="__cf_email__">QuickRidez@gmail.com</span></a>
+                                <a href=""><span class="__cf_email__">ridez@gmail.com</span></a>
                             </div>
                         </div>
                     </div>
@@ -137,7 +137,7 @@
                             <div class="contact-icon mb-30"><i class="icon-location-fill"></i></div>
                             <h5 class="contact-title mb-15">Our Location</h5>
                             <div class="contact-content">
-                                <a href="#">HNO.1611/82 , orda voilo vaddo , Candolim, goa 403515</a>
+                                <a href="#">H.no 307/6 Sangolda liverament waddow bardez north Goa - 403511</a>
                             </div>
                         </div>
                     </div>
@@ -226,7 +226,7 @@
                 <div class="row">
                     <div class="col-xxl-12">
                         <div class="google-map">
-                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3844.375494215301!2d73.76058867499295!3d15.517988485084464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfc10019613c15%3A0xedbb5f54185bbf75!2sVaddo!5e0!3m2!1sen!2sin!4v1758111830838!5m2!1sen!2sin" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d916479.8768501937!2d73.7075166199354!3d15.5593612734322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4968108c30ff4e2d%3A0x8755115c53aa0619!2sQuickRidez!5e0!3m2!1sen!2sin!4v1759209327111!5m2!1sen!2sin" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                     </div>
                 </div>

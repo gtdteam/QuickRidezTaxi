@@ -6,33 +6,33 @@
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Best taxi Service in Goa | Airport Pickup & Sightseeing Cabs – Yuvraj Taxi</title>
-    <meta name="description" content="Book reliable taxi service in Goa with Yuvraj Taxi. Affordable airport transfers, sightseeing tours, outstation trips & 24/7 cab booking">
+    <title>Best taxi Service in Goa | Airport Pickup & Sightseeing Cabs – QuickRIdez Taxi & Rental</title>
+    <meta name="description" content="Book reliable taxi service in Goa with QuickRIdez Taxi & Rental. Affordable airport transfers, sightseeing tours, outstation trips & 24/7 cab booking">
     <meta name="keywords" content="taxi service in Goa, airport taxi Goa / airport pickup Goa, Candolim taxi service, North Goa sightseeing taxi, South Goa sightseeing taxi, outstation trips from Goa taxi, how much is taxi from Goa airport to Baga, best day trips from Goa by taxi, cheap taxi service Goa, train station drop in Goa taxi, luxury taxi hire Goa, cab near me, cab service near me Goa.">
 
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://yuvrajtaxiservice.co.in/index.php" />
 
-    <meta property="og:title" content="Yuvraj Taxi Service Goa | Affordable Airport & Sightseeing Cabs" />
-    <meta property="og:description" content="Book Yuvraj Taxi Service in Goa for airport transfers, sightseeing tours, Candolim taxi, and outstation trips at best prices. Reliable & professional cab service." />
+    <meta property="og:title" content="QuickRIdez Taxi & Rental Service Goa | Affordable Airport & Sightseeing Cabs" />
+    <meta property="og:description" content="Book QuickRIdez Taxi & Rental Service in Goa for airport transfers, sightseeing tours, Candolim taxi, and outstation trips at best prices. Reliable & professional cab service." />
     <meta property="og:image" content="https://yuvrajtaxiservice.co.in/images/fleet.jpg" />
     <meta property="og:url" content="https://yuvrajtaxiservice.co.in/" />
     <meta property="og:type" content="website" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Yuvraj Taxi Service Goa | Affordable Airport & Sightseeing Cabs" />
-    <meta name="twitter:description" content="Hire affordable taxi service in Goa. Airport pickup, North & South Goa sightseeing, Candolim cabs, and outstation trips with Yuvraj Taxi Service." />
+    <meta name="twitter:title" content="QuickRIdez Taxi & Rental Service Goa | Affordable Airport & Sightseeing Cabs" />
+    <meta name="twitter:description" content="Hire affordable taxi service in Goa. Airport pickup, North & South Goa sightseeing, Candolim cabs, and outstation trips with QuickRIdez Taxi & Rental Service." />
     <meta name="twitter:image" content="https://yuvrajtaxiservice.co.in/images/fleet.jpg" />
 
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "TaxiService",
-            "name": "Yuvraj Taxi Service",
+            "name": "QuickRIdez Taxi & Rental Service",
             "url": "https://yuvrajtaxiservice.co.in/",
             "logo": "https://yuvrajtaxiservice.co.in/images/logo.png",
             "image": "https://yuvrajtaxiservice.co.in/images/fleet.jpg",
-            "description": "Yuvraj Taxi Service offers reliable taxi service in Goa including airport pickup, sightseeing tours, Candolim cabs, and outstation trips at affordable prices.",
+            "description": "QuickRIdez Taxi & Rental Service offers reliable taxi service in Goa including airport pickup, sightseeing tours, Candolim cabs, and outstation trips at affordable prices.",
             "telephone": "+91-7420943161",
             "address": {
                 "@type": "PostalAddress",
@@ -102,7 +102,7 @@
                                         <div class="banner-two-content">
                                             <h1 class="banner-title medium fw-7 mb-20 white-text">
                                                 Best Taxi Services in <span class="yellow-shape">Goa <img
-                                                        src="images/yellow-shape.png" alt="yellow-shape"></span><br>Yuvraj Taxi Services
+                                                        src="images/yellow-shape.png" alt="yellow-shape"></span><br>QuickRIdez Taxi & Rental Services
                                             </h1>
                                             <p class="banner-description mb-20">Airport transfers, sightseeing tours, and outstation trips at unbeatable prices. Clean cars. Trusted drivers. </p>
                                         </div>
@@ -171,7 +171,7 @@
                     <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12">
                         <div class="section-title-wrapper mb-35">
                             <span class="section-subtitle mb-15">About Us</span>
-                            <h2 class="section-title mb-20">Choose from the Best Cabs in North Goa - Yuvraj Taxi Services</h2>
+                            <h2 class="section-title mb-20">Choose from the Best Cabs in North Goa - QuickRIdez Taxi & Rental Services</h2>
                         </div>
                         <div>
                             <p>Explore North Goa with the best taxi in Candolim, reliable taxi in Baga, and affordable Calangute taxi service all at your fingertips. Whether you need a budget-friendly hatchback, a comfortable sedan for your family, a spacious SUV for groups, a luxury car for a premium experience, or a tempo traveller for large parties, we have the perfect cab option for you. Our professional drivers, clean vehicles, and 24/7 availability ensure a hassle-free and safe journey.
@@ -778,6 +778,35 @@
                         <div class="pricing-wrapper pricing-style">
                             <div class="pricing-thumb-wrapper position-relative">
                                 <div class="pricing-thumb">
+                                    <img src="images/car/car-10.png" alt="image">
+                                </div>
+                            </div>
+                            <div class="pricing-content">
+                                <h5 class="pb-4 text-center">Swift Dzire</h5>
+                                <div class="pricing-content-list">
+                                    <ul>
+                                        <li>Seating Capacity - 4 +1</li>
+                                        <li>8 Hrs / 80 Kms: ₹2500</li>
+                                        <li>Extra km - ₹25/km above 80kms</li>
+                                        <li>Extra hrs - ₹200/hr above 8hrs</li>
+                                        <li>Night Charges (After 10 PM) - ₹300</li>
+                                        <li>Base Fare: ₹4500</li>
+                                        <li>Included: 300 kms per day</li>
+                                        <li>Extra Km: ₹15 per km</li>
+                                        <li>Toll & parking fee, state tax - extra</li>
+                                    </ul>
+                                </div>
+                                <div class="pricing-btn">
+                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-12">
+                        <div class="pricing-wrapper pricing-style">
+                            <div class="pricing-thumb-wrapper position-relative">
+                                <div class="pricing-thumb">
                                     <img src="images/car/car-1.png" alt="image">
                                 </div>
                             </div>
@@ -876,35 +905,6 @@
                                         <li>8 Hrs / 80 Kms: ₹3500</li>
                                         <li>Extra km - ₹30/km above 80kms</li>
                                         <li>Extra hrs - ₹300/hr above 8hrs</li>
-                                        <li>Night Charges (After 10 PM) - ₹300</li>
-                                        <li>Base Fare: ₹4500</li>
-                                        <li>Included: 300 kms per day</li>
-                                        <li>Extra Km: ₹15 per km</li>
-                                        <li>Toll & parking fee, state tax - extra</li>
-                                    </ul>
-                                </div>
-                                <div class="pricing-btn">
-                                    <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-xl-4 col-lg-4 col-md-12">
-                        <div class="pricing-wrapper pricing-style">
-                            <div class="pricing-thumb-wrapper position-relative">
-                                <div class="pricing-thumb">
-                                    <img src="images/car/car-5.png" alt="image">
-                                </div>
-                            </div>
-                            <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Innova Hycross</h5>
-                                <div class="pricing-content-list">
-                                    <ul>
-                                        <li>Seating Capacity - 8 +1</li>
-                                        <li>8 Hrs / 80 Kms: ₹4500</li>
-                                        <li>Extra km - ₹35/km above 80kms</li>
-                                        <li>Extra hrs - ₹350/hr above 8hrs</li>
                                         <li>Night Charges (After 10 PM) - ₹300</li>
                                         <li>Base Fare: ₹4500</li>
                                         <li>Included: 300 kms per day</li>
@@ -1254,7 +1254,7 @@
                                     <div class="section-title-wrapper mb-30">
                                         <span class="section-subtitle color-warning mb-15">Get offer now</span>
                                         <h2 class="section-title white-text mb-20">Ultimate Tour & Travel Guide!</h2>
-                                        <p>Some facts about us to know to travel stress free with - Yuvraj Taxi Services</p>
+                                        <p>Some facts about us to know to travel stress free with - QuickRIdez Taxi & Rental Services</p>
                                     </div>
                                     <div class="offer-btn">
                                         <a href=""

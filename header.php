@@ -21,7 +21,7 @@
 
                 <div class="mobile-menu fix mb-25"></div>
                 <div class="offcanvas-about d-none d-lg-block mb-25">
-                    <h5 class="offcanvas-title-meta">About Yuvraj Taxi Services</h5>
+                    <h5 class="offcanvas-title-meta">About QuickRIdez Taxi & Rental Services</h5>
                     <p>Explore stunning destinations and create immersive travel experiences that inspire wanderlust
                         and captivate your audience from the start.</p>
                 </div>
@@ -39,7 +39,7 @@
                         </li>
                         <li class="d-flex align-items-center gap-10">
                             <div class="offcanvas-contact-text">
-                                <a href="tel:+917420943161">+91 7420943161,</a>
+                                <a href="tel:+919834437434">+91 9834437434 </a>
                             </div>
                         </li>
                         <li class="d-flex align-items-center gap-10">
@@ -48,7 +48,7 @@
                                         class="fal fa-envelope"></i></a>
                             </div>
                             <div class="offcanvas-contact-text">
-                                <a href=""><span class="">yuvrajgoataxi@gmail.com</span></a>
+                                <a href=""><span class="">QuickRidez@gmail.com</span></a>
                             </div>
                         </li>
                     </ul>
@@ -75,11 +75,11 @@
                 <div class="header-top-left d-flex align-items-center">
                     <div class="header-top-left-item">
                         <span><i class="fa-solid fa-location-dot"></i></span>
-                        <a href="#">HNO.1611/82 , orda voilo vaddo , Candolim, goa 403515</a>
+                        <a href="#">H.no 307/6 Sangolda liverament waddow bardez north Goa - 403511</a>
                     </div>
                     <div class="header-top-left-item">
                         <span><i class="fa-solid fa-phone"></i></span>
-                        <a href="">+91 7420943161</a>
+                        <a href="">+91 9834437434</a>
                     </div>
                 </div>
                 <div class="heder-top-right d-none d-md-flex align-items-center gap-3">
@@ -135,8 +135,7 @@
                                                     </li>
                                                 </ul>
                                             </li>
-                                            <li><a href="fleet.php">Our Fleets</a></li>
-                                            <!-- <li><a href="package.php">Packages</a></li> -->
+                                            <li><a href="fleet.php">Our Fleets</a></li> 
                                             <li><a href="book.php">Book Now</a></li>
                                             <li><a href="contact.php">Contact Us</a></li>
                                         </ul>
@@ -155,7 +154,7 @@
                         </div>
                     </div>
                     <div class="d-none d-md-block">
-                        <a href="https://api.whatsapp.com/send?phone=7420943161" target="_blank" class="bd-primary-btn btn-style has-arrow is-bg btn-tertiary is-white">
+                        <a href="https://api.whatsapp.com/send?phone=9834437434" target="_blank" class="bd-primary-btn btn-style has-arrow is-bg btn-tertiary is-white">
                             <span class="bd-primary-btn-arrow arrow-right"><i class="fa-regular fa-arrow-right"></i></span>
                             <span class="bd-primary-btn-text">Call Now</span>
                             <span class="bd-primary-btn-circle"></span>

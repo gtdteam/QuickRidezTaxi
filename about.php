@@ -6,33 +6,33 @@
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Best taxi Service in Goa | Airport Pickup & Sightseeing Cabs – Yuvraj Taxi</title>
-    <meta name="description" content="Book reliable taxi service in Goa with Yuvraj Taxi. Affordable airport transfers, sightseeing tours, outstation trips & 24/7 cab booking">
+    <title>Best taxi Service in Goa | Airport Pickup & Sightseeing Cabs – QuickRIdez Taxi & Rental</title>
+    <meta name="description" content="Book reliable taxi service in Goa with QuickRIdez Taxi & Rental. Affordable airport transfers, sightseeing tours, outstation trips & 24/7 cab booking">
     <meta name="keywords" content="taxi service in Goa, airport taxi Goa / airport pickup Goa, Candolim taxi service, North Goa sightseeing taxi, South Goa sightseeing taxi, outstation trips from Goa taxi, how much is taxi from Goa airport to Baga, best day trips from Goa by taxi, cheap taxi service Goa, train station drop in Goa taxi, luxury taxi hire Goa, cab near me, cab service near me Goa.">
 
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://yuvrajtaxiservice.co.in/index.php" />
 
-    <meta property="og:title" content="Yuvraj Taxi Service Goa | Affordable Airport & Sightseeing Cabs" />
-    <meta property="og:description" content="Book Yuvraj Taxi Service in Goa for airport transfers, sightseeing tours, Candolim taxi, and outstation trips at best prices. Reliable & professional cab service." />
+    <meta property="og:title" content="QuickRIdez Taxi & Rental Service Goa | Affordable Airport & Sightseeing Cabs" />
+    <meta property="og:description" content="Book QuickRIdez Taxi & Rental Service in Goa for airport transfers, sightseeing tours, Candolim taxi, and outstation trips at best prices. Reliable & professional cab service." />
     <meta property="og:image" content="https://yuvrajtaxiservice.co.in/images/fleet.jpg" />
     <meta property="og:url" content="https://yuvrajtaxiservice.co.in/" />
     <meta property="og:type" content="website" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Yuvraj Taxi Service Goa | Affordable Airport & Sightseeing Cabs" />
-    <meta name="twitter:description" content="Hire affordable taxi service in Goa. Airport pickup, North & South Goa sightseeing, Candolim cabs, and outstation trips with Yuvraj Taxi Service." />
+    <meta name="twitter:title" content="QuickRIdez Taxi & Rental Service Goa | Affordable Airport & Sightseeing Cabs" />
+    <meta name="twitter:description" content="Hire affordable taxi service in Goa. Airport pickup, North & South Goa sightseeing, Candolim cabs, and outstation trips with QuickRIdez Taxi & Rental Service." />
     <meta name="twitter:image" content="https://yuvrajtaxiservice.co.in/images/fleet.jpg" />
 
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "TaxiService",
-            "name": "Yuvraj Taxi Service",
+            "name": "QuickRIdez Taxi & Rental Service",
             "url": "https://yuvrajtaxiservice.co.in/",
             "logo": "https://yuvrajtaxiservice.co.in/images/logo.png",
             "image": "https://yuvrajtaxiservice.co.in/images/fleet.jpg",
-            "description": "Yuvraj Taxi Service offers reliable taxi service in Goa including airport pickup, sightseeing tours, Candolim cabs, and outstation trips at affordable prices.",
+            "description": "QuickRIdez Taxi & Rental Service offers reliable taxi service in Goa including airport pickup, sightseeing tours, Candolim cabs, and outstation trips at affordable prices.",
             "telephone": "+91-7420943161",
             "address": {
                 "@type": "PostalAddress",
@@ -122,9 +122,9 @@
                     <div class="col-xl-6 col-lg-5 col-md-12">
                         <div class="about-content-wrapper">
                             <div class="section-title-wrapper mb-35">
-                                <span class="section-subtitle mb-15">About Yuvraj Taxi Service</span>
+                                <span class="section-subtitle mb-15">About QuickRIdez Taxi & Rental Service</span>
                                 <h2 class="section-title mb-20">Best Travel Agency in Goa</h2>
-                                <p>Yuvraj Taxi Service was founded with a simple mission—to make travel in Goa easy, safe, and affordable. From airport pickups to sightseeing tours, we have served hundreds of happy customers, earning a reputation for punctuality and professionalism. Our commitment to transparent pricing and exceptional customer service has made us a trusted name for both tourists and locals.
+                                <p>QuickRIdez Taxi & Rental Service was founded with a simple mission—to make travel in Goa easy, safe, and affordable. From airport pickups to sightseeing tours, we have served hundreds of happy customers, earning a reputation for punctuality and professionalism. Our commitment to transparent pricing and exceptional customer service has made us a trusted name for both tourists and locals.
                                 </p>
                             </div>
                             <div class="about-feature-list">
@@ -161,7 +161,7 @@
                         <div class="about-content-wrapper">
                             <div class="section-title-wrapper mb-35">
                                 <p>We offer a diverse fleet of well-maintained vehicles, including sedans, SUVs, luxury cars, and tempo travellers. Every vehicle is regularly cleaned and serviced, ensuring a comfortable journey for solo travelers, families, and groups. Our drivers are experienced locals who know Goa’s roads and hidden gems, making every trip both convenient and memorable.</p>
-                                <p>At Yuvraj Taxi Service, customer satisfaction is our priority. Whether you’re planning a weekend getaway, corporate travel, or an outstation trip, we tailor our services to meet your needs. By combining technology for easy online bookings with friendly, on-ground assistance, we ensure your experience in Goa is smooth, enjoyable, and unforgettable.</p>
+                                <p>At QuickRIdez Taxi & Rental Service, customer satisfaction is our priority. Whether you’re planning a weekend getaway, corporate travel, or an outstation trip, we tailor our services to meet your needs. By combining technology for easy online bookings with friendly, on-ground assistance, we ensure your experience in Goa is smooth, enjoyable, and unforgettable.</p>
                             </div>
                         </div>
                     </div>
