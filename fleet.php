@@ -434,7 +434,7 @@
                                 </div>
                             </div>
                             <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Baleno Outo</h5>
+                                <h5 class="pb-4 text-center">Baleno Auto</h5>
                                 <p>1800/- per day</p>
                                 <div class="pricing-btn">
                                     <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
@@ -481,7 +481,7 @@
                         <div class="pricing-wrapper pricing-style">
                             <div class="pricing-thumb-wrapper position-relative">
                                 <div class="pricing-thumb">
-                                    <img src="images/car/rental-6.png" alt="image">
+                                    <img src="images/car/rental-8.png" alt="image">
                                 </div>
                             </div>
                             <div class="pricing-content">
@@ -515,11 +515,11 @@
                         <div class="pricing-wrapper pricing-style">
                             <div class="pricing-thumb-wrapper position-relative">
                                 <div class="pricing-thumb">
-                                    <img src="images/car/rental-8.png" alt="image">
+                                    <img src="images/car/rental-6.png" alt="image">
                                 </div>
                             </div>
                             <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Crysta Outo</h5>
+                                <h5 class="pb-4 text-center">Crysta Auto</h5>
                                 <p>4500/- per day</p>
                                 <div class="pricing-btn">
                                     <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
@@ -536,7 +536,7 @@
                                 </div>
                             </div>
                             <div class="pricing-content">
-                                <h5 class="pb-4 text-center">Thar Outo</h5>
+                                <h5 class="pb-4 text-center">Thar Auto</h5>
                                 <p>4500/- per day</p>
                                 <div class="pricing-btn">
                                     <a class="bd-btn btn-style radius-60 w-100" href="book.php">Book Now</a>
